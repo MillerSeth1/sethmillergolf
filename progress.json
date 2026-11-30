@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-11-30",
   "seasonStarts": "2026-10",
   "goal": "VGA Nationals at Chambers Bay (Sep 19, 2027)",
   "note": "Season prep is underway. Every GOLFTEC lesson, practice session, casual round, and event is logged here on the climb to VGA Nationals at Chambers Bay in 2027.",
@@ -212,6 +212,20 @@
       "course": "GOLFTEC Tucson",
       "hours": 0.5,
       "notes": "30-minute practice session: hybrid and driver."
+    },
+    {
+      "date": "2026-11-30",
+      "type": "lesson",
+      "course": "GOLFTEC Tucson",
+      "hours": 0.5,
+      "notes": "30-minute lesson."
+    },
+    {
+      "date": "2026-11-30",
+      "type": "practice",
+      "course": "GOLFTEC Tucson",
+      "hours": 0.5,
+      "notes": "30-minute practice session."
     }
   ]
 }
