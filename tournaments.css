@@ -1,0 +1,179 @@
+/* 2026–27 Tournament Schedule */
+
+.page-hero-schedule { padding: 150px 0 72px; }
+.page-hero-schedule .hero-eyebrow { color: var(--cream); margin-bottom: 18px; }
+.schedule-lead {
+  margin: 22px 0 0;
+  max-width: 46ch;
+  font-size: clamp(17px, 1.7vw, 20px);
+  color: var(--muted);
+  line-height: 1.55;
+}
+.section-schedule { padding: clamp(48px, 7vw, 96px) 0 96px; }
+.schedule-note { margin: 0 0 22px; }
+.schedule-pay-note {
+  margin: 0 0 36px;
+  max-width: 72ch;
+  font-size: 16px;
+  color: #4A3A2E;
+  line-height: 1.6;
+}
+.schedule-fine { margin: 36px 0 0; }
+.schedule-fine a { font-weight: 600; }
+
+.schedule-list { display: flex; flex-direction: column; gap: 10px; }
+.schedule-list[hidden] { display: none; }
+
+.tourney {
+  display: grid;
+  grid-template-columns: 10.75rem minmax(0, 1.2fr) 9rem 7.25rem auto;
+  gap: 12px 18px;
+  align-items: center;
+  padding: 18px 20px;
+  background: var(--cream-2);
+  border-left: 4px solid var(--olive);
+}
+.tourney.is-waitlisted { border-left-color: var(--gold); }
+.tourney.is-registered { border-left-color: var(--turquoise); }
+.tourney.is-sponsored {
+  border-left-color: var(--olive);
+  background: #e7efe0;
+}
+.tourney-date {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: #4A3A2E;
+  white-space: nowrap;
+  letter-spacing: .01em;
+}
+.tourney-event { min-width: 0; }
+.tourney-course {
+  margin: 0;
+  font-family: var(--display);
+  font-stretch: 100%;
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+  color: var(--g800);
+  line-height: 1.05;
+}
+.tourney-city { margin: 4px 0 0; font-size: 14px; color: #5A4A3E; }
+.tourney-status {
+  justify-self: start;
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-family: var(--body);
+  font-weight: 700;
+  font-size: 10px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  background: var(--g800);
+  color: var(--cream);
+  white-space: nowrap;
+}
+.tourney-status.is-waitlisted { background: var(--gold); color: var(--g900); }
+.tourney-status.is-registered { background: var(--turquoise); color: var(--cream); }
+.tourney.is-full { opacity: .7; }
+.tourney-status.is-full { background: transparent; color: #8A3B2A; border: 1px solid rgba(138,59,42,.5); }
+.tourney-status.is-not-entered { background: transparent; color: #5A4A3E; border: 1px solid rgba(42,26,20,.35); }
+.tourney-cost {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: .02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--g800);
+  text-align: right;
+  white-space: nowrap;
+}
+.tourney-cost small {
+  display: inline-block;
+  margin-left: 4px;
+  font-family: var(--body);
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0;
+  color: #5A4A3E;
+}
+.tourney-action { justify-self: end; text-align: right; }
+.tourney-action .btn {
+  padding: 11px 16px;
+  font-size: 12px;
+  letter-spacing: .07em;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.tourney-sponsored {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 14px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--olive);
+}
+.tourney-sponsor-label {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #5A4A3E;
+  font-style: italic;
+}
+.tourney-action .btn[aria-disabled="true"],
+.tourney-action .btn:disabled {
+  background: #c5bbae;
+  color: #5A4A3E;
+  box-shadow: none;
+  cursor: not-allowed;
+  pointer-events: none;
+  transform: none;
+}
+
+.schedule-error {
+  padding: 28px 22px;
+  background: var(--cream-2);
+  border-left: 4px solid var(--terracotta);
+  color: #4A3A2E;
+}
+
+@media (max-width: 1180px) {
+  .site-nav { gap: 12px; }
+  .site-nav a { font-size: 12px; letter-spacing: .1em; }
+}
+
+@media (max-width: 1040px) {
+  .tourney {
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "date status"
+      "event event"
+      "cost action";
+    align-items: start;
+  }
+  .tourney-date { grid-area: date; }
+  .tourney-event { grid-area: event; }
+  .tourney-status { grid-area: status; justify-self: end; }
+  .tourney-cost { grid-area: cost; text-align: left; align-self: center; }
+  .tourney-action { grid-area: action; }
+}
+
+@media (max-width: 600px) {
+  .page-hero-schedule { padding: 130px 0 56px; }
+  .tourney { padding: 16px 14px 16px 16px; gap: 10px 12px; }
+  .tourney-course { font-size: 20px; }
+  .tourney-action,
+  .tourney-action .btn { width: 100%; }
+  .tourney {
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "date status"
+      "event event"
+      "cost cost"
+      "action action";
+  }
+  .tourney-cost { text-align: left; font-size: 24px; }
+  .schedule-pay-note { font-size: 15px; }
+}

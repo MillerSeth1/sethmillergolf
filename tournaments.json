@@ -1,0 +1,182 @@
+{
+  "lastUpdated": "2026-11-30",
+  "feeNote": "Every listed cost includes the $20 VGA registration fee.",
+  "events": [
+    {
+      "id": "starr-pass",
+      "date": "2027-01-02",
+      "course": "Starr Pass",
+      "city": "Tucson",
+      "status": "waitlisted",
+      "cost": 144,
+      "costNote": "",
+      "sponsored": false,
+      "paymentLink": "https://donate.stripe.com/fZu8wIcr54ujf1q1cs9k40M"
+    },
+    {
+      "id": "sewailo",
+      "date": "2027-01-03",
+      "course": "Sewailo",
+      "city": "Tucson",
+      "status": "waitlisted",
+      "cost": 134,
+      "costNote": "",
+      "sponsored": false,
+      "paymentLink": "https://donate.stripe.com/00weV64YDf8X5qQ9IY9k40N"
+    },
+    {
+      "id": "gcu",
+      "date": "2027-01-08",
+      "course": "GCU Golf Course",
+      "city": "Phoenix",
+      "status": "registered",
+      "cost": 130,
+      "costNote": "",
+      "sponsored": false,
+      "paymentLink": "https://donate.stripe.com/3cI6oAgHlf8XaLa4oE9k40O"
+    },
+    {
+      "id": "palm-valley",
+      "date": "2027-01-23",
+      "course": "Palm Valley",
+      "city": "Goodyear",
+      "status": "registered",
+      "cost": 160,
+      "costNote": "+ tax",
+      "sponsored": false,
+      "paymentLink": "https://donate.stripe.com/4gM6oA9eTe4TbPeaN29k40P"
+    },
+    {
+      "id": "junior-national",
+      "date": "2027-01-30",
+      "course": "Junior National",
+      "city": "Goodyear",
+      "status": "registered",
+      "cost": 91,
+      "costNote": "",
+      "sponsored": false,
+      "paymentLink": "https://donate.stripe.com/eVqeV69eTaSH7yYdZe9k40Q"
+    },
+    {
+      "id": "falcon-dunes",
+      "date": "2027-02-21",
+      "course": "Falcon Dunes",
+      "city": "Waddell",
+      "status": "full",
+      "cost": 127,
+      "costNote": "",
+      "sponsored": false,
+      "paymentLink": "https://donate.stripe.com/bJe8wIbn1f8Xf1qcVa9k40R"
+    },
+    {
+      "id": "tubac",
+      "date": "2027-03-13",
+      "course": "Tubac Golf Resort",
+      "city": "Tubac",
+      "status": "registered",
+      "cost": 153.25,
+      "costNote": "",
+      "sponsored": false,
+      "paymentLink": "https://donate.stripe.com/7sY3cogHl0e306wdZe9k40S"
+    },
+    {
+      "id": "the-rim",
+      "date": "2027-05-03",
+      "course": "The Rim",
+      "city": "Payson",
+      "status": "full",
+      "cost": 219.34,
+      "costNote": "",
+      "sponsored": false,
+      "paymentLink": "https://donate.stripe.com/8x27sEaiX5yn9H6dZe9k40T"
+    },
+    {
+      "id": "chaparral-pines",
+      "date": "2027-05-04",
+      "course": "Chaparral Pines",
+      "city": "Payson",
+      "status": "full",
+      "cost": 208.93,
+      "costNote": "",
+      "sponsored": false,
+      "paymentLink": "https://donate.stripe.com/eVqbIUcr5d0P7yYdZe9k40U"
+    },
+    {
+      "id": "gallery-south",
+      "date": "2027-05-30",
+      "course": "The Gallery South",
+      "city": "Marana",
+      "status": "not-entered",
+      "cost": 120,
+      "costNote": "",
+      "sponsored": false,
+      "paymentLink": "https://donate.stripe.com/8x2cMY0In8Kz5qQ3kA9k40V"
+    },
+    {
+      "id": "kierland",
+      "date": "2027-06-05",
+      "course": "Kierland",
+      "city": "Scottsdale",
+      "status": "not-entered",
+      "cost": 162,
+      "costNote": "",
+      "sponsored": false,
+      "paymentLink": "https://donate.stripe.com/bJecMYbn11i71aAf3i9k40W"
+    },
+    {
+      "id": "tpc-champions-d1",
+      "date": "2027-06-06",
+      "course": "TPC Scottsdale Champions Day 1",
+      "city": "Scottsdale",
+      "status": "not-entered",
+      "cost": 143.9,
+      "costNote": "",
+      "sponsored": false,
+      "paymentLink": "https://donate.stripe.com/14AaEQfDhgd1dXmf3i9k40X"
+    },
+    {
+      "id": "tpc-champions-d2",
+      "date": "2027-06-07",
+      "course": "TPC Scottsdale Champions Day 2",
+      "city": "Scottsdale",
+      "status": "not-entered",
+      "cost": 127,
+      "costNote": "",
+      "sponsored": false,
+      "paymentLink": "https://donate.stripe.com/eVqeV63Uz5yn3iIg7m9k40Y"
+    },
+    {
+      "id": "grayhawk-talon",
+      "date": "2027-06-26",
+      "course": "Grayhawk Talon",
+      "city": "Scottsdale",
+      "status": "not-entered",
+      "cost": 212.71,
+      "costNote": "",
+      "sponsored": false,
+      "paymentLink": "https://donate.stripe.com/cNi7sE1MraSH2eEbR69k40Z"
+    },
+    {
+      "id": "we-ko-pa-saguaro",
+      "date": "2027-07-11",
+      "course": "We-Ko-Pa Saguaro",
+      "city": "Fort McDowell",
+      "status": "not-entered",
+      "cost": 117.65,
+      "costNote": "",
+      "sponsored": false,
+      "paymentLink": "https://donate.stripe.com/14AcMYezdaSH4mMdZe9k410"
+    },
+    {
+      "id": "copper-canyon",
+      "date": "2027-07-25",
+      "course": "Copper Canyon",
+      "city": "Buckeye",
+      "status": "not-entered",
+      "cost": 85,
+      "costNote": "+ tax",
+      "sponsored": false,
+      "paymentLink": "https://donate.stripe.com/5kQ8wIezdgd16uUf3i9k411"
+    }
+  ]
+}
