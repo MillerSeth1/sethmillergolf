@@ -44,6 +44,7 @@
   };
 
   const resultText = (e) => {
+    if (e.scoreText) return String(e.scoreText);
     const score = numOrNull(e.score);
     const par = numOrNull(e.par);
     if (score !== null) {
@@ -71,7 +72,7 @@
       }
       return sum;
     }, 0);
-    const roundsCount = entries.filter((e) => e.type === "round").length;
+    const roundsCount = entries.filter((e) => e.type === "round" && !e.partial).length;
     const scored = entries.filter(
       (e) => (e.type === "round" || e.type === "tournament") && numOrNull(e.score) !== null
     );

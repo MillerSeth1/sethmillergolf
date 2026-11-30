@@ -226,6 +226,14 @@
       "course": "GOLFTEC Tucson",
       "hours": 0.5,
       "notes": "30-minute practice session."
+    },
+    {
+      "date": "2026-11-30",
+      "type": "round",
+      "course": "Torres Blancas",
+      "partial": true,
+      "scoreText": "98 (est., 11 holes played)",
+      "notes": "Partial round, 11 holes played. 98 is a projected 18-hole score."
     }
   ]
 }
