@@ -57,7 +57,7 @@
     events.forEach((ev) => {
       if (ev.status === "registered") counts.registered += 1;
       if (ev.status === "waitlisted") counts.waitlisted += 1;
-      if (!ev.sponsored && ev.status !== "full") counts.open += 1;
+      if (!ev.sponsored) counts.open += 1;
     });
     if (kpis) {
       kpis.hidden = false;
@@ -77,9 +77,7 @@
         const classes = ["tourney", "is-" + status];
         if (sponsored) classes.push("is-sponsored");
         let action;
-        if (status === "full" && !sponsored) {
-          action = '<p class="tourney-sponsor-label">Field is full. Not open for sponsorship.</p>';
-        } else if (sponsored) {
+        if (sponsored) {
           action =
             '<p class="tourney-sponsored">Sponsored, thank you</p>' +
             '<p class="tourney-sponsor-label">' + escapeHtml(label) + "</p>";
