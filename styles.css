@@ -641,7 +641,7 @@ p, li { text-wrap: pretty; } .display, .hero-title, .contact-big { text-wrap: ba
 
 /* Sponsors Wall on light --cream (alternates cleanly between dark #packages and dark #contact) */
 .section-sponsors { background: var(--cream); color: var(--ink); overflow: hidden; isolation: isolate; }
-#sponsors { scroll-margin-top: 110px; }
+#sponsors, #support, #money, #your-support-gets { scroll-margin-top: 110px; }
 .section-sponsors::before {
   opacity: .16;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600' fill='none' stroke='%238A5A2E' stroke-width='1.2'%3E%3Cellipse cx='420' cy='260' rx='60' ry='38'/%3E%3Cellipse cx='420' cy='260' rx='110' ry='72'/%3E%3Cellipse cx='415' cy='262' rx='165' ry='110'/%3E%3Cellipse cx='405' cy='268' rx='225' ry='150'/%3E%3Cellipse cx='392' cy='276' rx='290' ry='196'/%3E%3Cellipse cx='378' cy='286' rx='360' ry='246'/%3E%3Cellipse cx='360' cy='298' rx='440' ry='300'/%3E%3C/svg%3E");
@@ -1235,4 +1235,138 @@ body.nav-open .site-header { backdrop-filter: none; -webkit-backdrop-filter: non
   .site-nav a::after { display: none; }
   .site-nav .nav-donate { margin-top: 18px; font-size: 18px; letter-spacing: .14em; padding: 16px 28px; }
   body.nav-open { overflow: hidden; }
+}
+
+/* Donation clarity — what gifts pay for, and what you get at each level */
+.hero-give {
+  margin: 18px 0 0;
+  font-size: 15px;
+  color: var(--muted);
+  max-width: 46ch;
+  line-height: 1.5;
+}
+.hero-give a { color: var(--gold); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.hero-give a:hover { color: var(--cream); }
+
+.money-lead {
+  margin: 22px 0 0;
+  max-width: 42ch;
+  color: #4A3A2E;
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.contact-give {
+  margin: 0 0 28px;
+  max-width: 48ch;
+  font-size: 16px;
+  color: var(--muted);
+  line-height: 1.55;
+  text-align: center;
+}
+.contact-inner .contact-give { align-self: center; }
+
+.give-guide {
+  margin: 0 0 36px;
+  padding: 28px 28px 22px;
+  border: 1.5px solid rgba(245, 241, 230, 0.16);
+  background: rgba(22, 14, 12, 0.45);
+}
+.give-guide-kicker {
+  margin: 0 0 14px;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+.give-guide-kicker::before {
+  content: "";
+  width: 52px;
+  height: 12px;
+  background: var(--geo) left center / contain no-repeat;
+  display: inline-block;
+}
+.give-guide-money {
+  margin: 0 0 22px;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--muted);
+  max-width: 62ch;
+}
+.give-levels { border-top: 1px solid rgba(245, 241, 230, 0.16); }
+.give-level {
+  display: grid;
+  grid-template-columns: 148px 1fr;
+  grid-template-areas: "amt gets" "name gets";
+  column-gap: 28px;
+  row-gap: 2px;
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(245, 241, 230, 0.12);
+}
+.give-level-amt {
+  grid-area: amt;
+  margin: 0;
+  font-family: var(--display);
+  font-stretch: 100%;
+  font-weight: 900;
+  font-size: 22px;
+  line-height: 1.1;
+  color: var(--gold);
+  text-transform: uppercase;
+}
+.give-level-name {
+  grid-area: name;
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--cream);
+}
+.give-level-gets {
+  grid-area: gets;
+  margin: 0;
+  align-self: center;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.give-guide-tax, .give-guide-more {
+  margin: 16px 0 0;
+  font-size: 13px;
+  color: rgba(245, 241, 230, 0.55);
+  line-height: 1.55;
+  max-width: 68ch;
+}
+.give-guide-more { margin-top: 8px; }
+
+.give-guide-light {
+  background: rgba(255, 255, 255, 0.62);
+  border-color: rgba(42, 26, 20, 0.12);
+  box-shadow: inset 0 4px 0 var(--gold);
+}
+.give-guide-light .give-guide-kicker { color: var(--olive); }
+.give-guide-light .give-guide-money,
+.give-guide-light .give-level-gets { color: #4A3A2E; }
+.give-guide-light .give-level-amt { color: var(--g800); }
+.give-guide-light .give-level-name { color: var(--g600); }
+.give-guide-light .give-levels,
+.give-guide-light .give-level { border-color: rgba(42, 26, 20, 0.12); }
+.give-guide-light .give-guide-tax,
+.give-guide-light .give-guide-more { color: #5A4A3E; }
+
+@media (max-width: 700px) {
+  .give-guide { padding: 22px 18px 16px; }
+  .give-level {
+    grid-template-columns: 1fr;
+    grid-template-areas: "amt" "name" "gets";
+    row-gap: 4px;
+    padding: 16px 0;
+  }
 }
