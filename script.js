@@ -227,7 +227,7 @@
         const list = Array.isArray(data.supporters) ? data.supporters : [];
         const visible = list.filter((s) => s && s.showName && String(s.name || "").trim());
         if (!visible.length) {
-          wall.innerHTML = "<p class=\"supporters-empty\">No public names yet — and that's by design. Every gift still counts, and the default is Anonymous.</p>";
+          wall.replaceChildren();
           return;
         }
         wall.innerHTML =
