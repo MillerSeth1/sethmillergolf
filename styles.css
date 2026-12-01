@@ -655,6 +655,63 @@ p, li { text-wrap: pretty; } .display, .hero-title, .contact-big { text-wrap: ba
 }
 .section-sponsors .sponsor-slot:hover { background: var(--cream-2); color: var(--g900); border-color: var(--gold); }
 
+/* Gear Partners — ambassador / in-kind brands, distinct from paid sponsor wall */
+.gear-partners {
+  margin-top: 72px;
+  padding-top: 56px;
+  border-top: 1px solid rgba(42, 26, 20, 0.16);
+}
+.gear-partners-kicker {
+  margin: 0 0 28px;
+  font-family: var(--display);
+  font-stretch: 100%;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--olive);
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+.gear-partners-kicker::before {
+  content: ""; width: 52px; height: 12px;
+  background: var(--geo) left center / contain no-repeat;
+  display: inline-block;
+}
+.gear-partners-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 28px 40px;
+}
+.gear-partner-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 22px;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.42);
+  border: 1.5px solid rgba(42, 26, 20, 0.14);
+  transition: border-color .3s, background-color .3s, box-shadow .3s;
+}
+.gear-partner-link:hover,
+.gear-partner-link:focus-visible {
+  border-color: var(--gold);
+  background: #fff;
+  box-shadow: 0 8px 22px rgba(42, 26, 20, 0.08);
+  outline: none;
+}
+.gear-partner-link img {
+  width: 180px;
+  height: auto;
+  display: block;
+}
+@media (max-width: 600px) {
+  .gear-partners { margin-top: 52px; padding-top: 40px; }
+  .gear-partner-link img { width: 160px; }
+}
+
 /* Contact hidden social & phone slots */
 .contact-extras { margin-top: 22px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
 .contact-phone {
