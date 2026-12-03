@@ -239,6 +239,13 @@
       "type": "practice",
       "notes": "1-hour practice session: driver and hybrid.",
       "hours": 1
+    },
+    {
+      "date": "2026-12-02",
+      "type": "practice",
+      "course": "GOLFTEC Tucson",
+      "hours": 0.5,
+      "notes": "30-minute practice session."
     }
   ]
 }
