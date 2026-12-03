@@ -111,7 +111,7 @@
       .join("");
   }
 
-  fetch("tournaments.json?v=2")
+  fetch("tournaments.json?v=3")
     .then((r) => (r.ok ? r.json() : Promise.reject(new Error("Could not load schedule"))))
     .then(render)
     .catch(() => {
