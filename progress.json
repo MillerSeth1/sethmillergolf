@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-02",
   "seasonStarts": "2026-10",
   "goal": "VGA Nationals at Chambers Bay (Sep 19, 2027)",
   "note": "Season prep is underway. Every GOLFTEC lesson, practice session, casual round, and event is logged here on the climb to VGA Nationals at Chambers Bay in 2027.",
@@ -233,6 +233,11 @@
       "course": "Torres Blancas",
       "notes": "Casual round.",
       "score": 98
+    },
+    {
+      "date": "2026-12-02",
+      "type": "practice",
+      "notes": "Practice: driver and hybrid work."
     }
   ]
 }
