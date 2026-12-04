@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-04",
   "seasonStarts": "2026-10",
   "goal": "VGA Nationals at Chambers Bay (Sep 19, 2027)",
   "note": "Season prep is underway. Every GOLFTEC lesson, practice session, casual round, and event is logged here on the climb to VGA Nationals at Chambers Bay in 2027.",
@@ -246,6 +246,14 @@
       "course": "GOLFTEC Tucson",
       "hours": 0.5,
       "notes": "30-minute practice session."
+    },
+    {
+      "date": "2026-12-04",
+      "type": "round",
+      "course": "Randolph Park, Dell Urich, Tucson, AZ",
+      "notes": "Casual 18-hole round. Birdie on 12, and a 44 on the back after a 48 out.",
+      "score": 92,
+      "par": 70
     }
   ]
 }
