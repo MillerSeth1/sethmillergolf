@@ -43,6 +43,15 @@
     return d === 0 ? "E" : d > 0 ? `+${d}` : `${d}`;
   };
 
+
+  const teesLabel = (e) => {
+    const tees = String(e.tees || "White").trim() || "White";
+    if (/^unknown$/i.test(tees)) return "Unknown";
+    const yards = numOrNull(e.yards);
+    if (yards === null) return `${tees}, —`;
+    return `${tees}, ${yards.toLocaleString("en-US")} yds`;
+  };
+
   const resultText = (e) => {
     if (e.scoreText) return String(e.scoreText);
     const score = numOrNull(e.score);
@@ -200,6 +209,7 @@
               <span class="log-type log-type-${esc(e.type)}">${esc(kind)}</span>
               ${esc(e.course || "—")}
             </td>
+            <td class="re-tees">${esc(teesLabel(e))}</td>
             <td class="re-result">${esc(resultText(e))}</td>
           </tr>
         `;
@@ -213,6 +223,7 @@
           <tr>
             <th scope="col">Date</th>
             <th scope="col">Course</th>
+            <th scope="col">Tees</th>
             <th scope="col">Score / Result</th>
           </tr>
         </thead>
@@ -221,7 +232,7 @@
     `;
   }
 
-  fetch("progress.json?v=14")
+  fetch("progress.json?v=15")
     .then((r) => {
       if (!r.ok) throw new Error("Could not load Season Log");
       return r.json();

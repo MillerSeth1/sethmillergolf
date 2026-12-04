@@ -140,7 +140,9 @@
       "date": "2026-11-14",
       "type": "tournament",
       "course": "El Conquistador Golf Course",
-      "notes": "Lions Golf Classic, 4-man scramble, team -3. Pusch Ridge Christian Academy fundraiser."
+      "notes": "Lions Golf Classic, 4-man scramble, team -3. Pusch Ridge Christian Academy fundraiser.",
+      "tees": "White",
+      "yards": 5717
     },
     {
       "date": "2026-11-16",
@@ -175,7 +177,8 @@
       "type": "round",
       "course": "Tubac Golf Resort",
       "notes": "Casual 18-hole round.",
-      "score": 91
+      "score": 91,
+      "tees": "White"
     },
     {
       "date": "2026-11-22",
@@ -190,7 +193,8 @@
       "course": "Haven Golf Club, Green Valley, AZ",
       "notes": "Casual 18-hole round.",
       "score": 105,
-      "par": 72
+      "par": 72,
+      "tees": "Unknown"
     },
     {
       "date": "2026-11-25",
@@ -232,7 +236,9 @@
       "type": "round",
       "course": "Torres Blancas",
       "notes": "Casual round.",
-      "score": 98
+      "score": 98,
+      "tees": "White",
+      "yards": 5725
     },
     {
       "date": "2026-12-02",
@@ -253,7 +259,9 @@
       "course": "Randolph Park, Dell Urich, Tucson, AZ",
       "notes": "Casual 18-hole round. Birdie on 12, and a 44 on the back after a 48 out.",
       "score": 92,
-      "par": 70
+      "par": 70,
+      "tees": "White",
+      "yards": 6121
     }
   ]
 }
