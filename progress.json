@@ -176,9 +176,10 @@
       "date": "2026-11-21",
       "type": "round",
       "course": "Tubac Golf Resort",
-      "notes": "Casual 18-hole round.",
+      "notes": "Casual 18-hole round. Rancho/Otero.",
       "score": 91,
-      "tees": "White"
+      "tees": "White",
+      "yards": 5696
     },
     {
       "date": "2026-11-22",
@@ -194,7 +195,8 @@
       "notes": "Casual 18-hole round.",
       "score": 105,
       "par": 72,
-      "tees": "Unknown"
+      "tees": "Blue",
+      "yards": 6905
     },
     {
       "date": "2026-11-25",
