@@ -122,7 +122,7 @@
     });
   }
 
-  // Countdown to VGA Nationals
+  // Countdown to the next event (reads data-countdown)
   const clock = document.querySelector("[data-countdown]");
   if (clock) {
     const target = new Date(clock.getAttribute("data-countdown")).getTime();
