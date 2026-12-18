@@ -179,7 +179,10 @@
       "notes": "Casual 18-hole round. Rancho/Otero.",
       "score": 91,
       "tees": "White",
-      "yards": 5696
+      "yards": 5696,
+      "par": 72,
+      "rating": 67.0,
+      "slope": 120
     },
     {
       "date": "2026-11-22",
@@ -196,7 +199,9 @@
       "score": 105,
       "par": 72,
       "tees": "Blue",
-      "yards": 6905
+      "yards": 6905,
+      "rating": 71.0,
+      "slope": 121
     },
     {
       "date": "2026-11-25",
@@ -240,7 +245,10 @@
       "notes": "Casual round.",
       "score": 98,
       "tees": "White",
-      "yards": 5725
+      "yards": 5725,
+      "par": 72,
+      "rating": 67.6,
+      "slope": 121
     },
     {
       "date": "2026-12-02",
@@ -263,7 +271,9 @@
       "score": 92,
       "par": 70,
       "tees": "White",
-      "yards": 6121
+      "yards": 6121,
+      "rating": 67.8,
+      "slope": 116
     },
     {
       "date": "2026-12-07",
@@ -328,7 +338,10 @@
       "notes": "Casual 18-hole round. 49 out, 47 back. Near the green in regulation on 16 of 18; putting is the focus next.",
       "score": 96,
       "par": 71,
-      "tees": "White"
+      "tees": "White",
+      "yards": 5078,
+      "rating": 64.2,
+      "slope": 121
     }
   ]
 }

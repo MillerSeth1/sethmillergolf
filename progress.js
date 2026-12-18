@@ -48,8 +48,11 @@
     const tees = String(e.tees || "White").trim() || "White";
     if (/^unknown$/i.test(tees)) return "Unknown";
     const yards = numOrNull(e.yards);
-    if (yards === null) return `${tees}, —`;
-    return `${tees}, ${yards.toLocaleString("en-US")} yds`;
+    const rating = numOrNull(e.rating);
+    const slope = numOrNull(e.slope);
+    const rs = rating !== null && slope !== null ? ` · ${rating.toFixed(1)}/${slope}` : "";
+    if (yards === null) return `${tees}, —${rs}`;
+    return `${tees}, ${yards.toLocaleString("en-US")} yds${rs}`;
   };
 
   const resultText = (e) => {
@@ -223,7 +226,7 @@
           <tr>
             <th scope="col">Date</th>
             <th scope="col">Course</th>
-            <th scope="col">Tees</th>
+            <th scope="col">Tees (rating/slope)</th>
             <th scope="col">Score / Result</th>
           </tr>
         </thead>
