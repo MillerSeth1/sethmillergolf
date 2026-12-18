@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "seasonStarts": "2026-10",
   "goal": "A competitive amateur season in Southern Arizona",
   "note": "Season prep is underway. Every GOLFTEC lesson, practice session, casual round, and event is logged here.",
@@ -320,6 +320,15 @@
       "course": "GOLFTEC Tucson",
       "hours": 0.5,
       "notes": "30-minute practice session."
+    },
+    {
+      "date": "2026-12-18",
+      "type": "round",
+      "course": "Canoa Ranch Golf Club, Green Valley, AZ",
+      "notes": "Casual 18-hole round. 49 out, 47 back. Near the green in regulation on 16 of 18; putting is the focus next.",
+      "score": 96,
+      "par": 71,
+      "tees": "White"
     }
   ]
 }
