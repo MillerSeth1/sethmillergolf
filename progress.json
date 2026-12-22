@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-21",
   "seasonStarts": "2026-10",
   "goal": "A competitive amateur season in Southern Arizona",
   "note": "Season prep is underway. Every GOLFTEC lesson, practice session, casual round, and event is logged here.",
@@ -342,6 +342,15 @@
       "yards": 5078,
       "rating": 64.2,
       "slope": 121
+    },
+    {
+      "date": "2026-12-21",
+      "type": "round",
+      "course": "San Ignacio Golf Club, Green Valley, AZ",
+      "notes": "Casual 18-hole round in heavy wind. 50 out, 51 back. 14/18 near GIR (5/18 GIR), 38% scrambling, only 2 bad tee shots; 12 three-putts.",
+      "score": 101,
+      "par": 72,
+      "tees": "White"
     }
   ]
 }
