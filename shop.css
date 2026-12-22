@@ -87,3 +87,5 @@
 }
 /* Fix (also present on the live site): the solid header's backdrop-filter traps the fixed mobile menu inside the header once you scroll. */
 body.nav-open .site-header { backdrop-filter: none; -webkit-backdrop-filter: none; }
+
+.shop-giveback { margin-top: 8px; }
