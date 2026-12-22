@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "seasonStarts": "2026-10",
   "goal": "A competitive amateur season in Southern Arizona",
   "note": "Season prep is underway. Every GOLFTEC lesson, practice session, casual round, and event is logged here.",
@@ -345,12 +345,26 @@
     },
     {
       "date": "2026-12-21",
+      "type": "practice",
+      "course": "GOLFTEC Tucson",
+      "hours": 0.5,
+      "notes": "30-minute practice session."
+    },
+    {
+      "date": "2026-12-21",
       "type": "round",
       "course": "San Ignacio Golf Club, Green Valley, AZ",
       "notes": "Casual 18-hole round in heavy wind. 50 out, 51 back. 14/18 near GIR (5/18 GIR), 38% scrambling, only 2 bad tee shots; 12 three-putts.",
       "score": 101,
       "par": 72,
       "tees": "White"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "practice",
+      "course": "GOLFTEC Tucson",
+      "hours": 0.5,
+      "notes": "30-minute practice session."
     }
   ]
 }
