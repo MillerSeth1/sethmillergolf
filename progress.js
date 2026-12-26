@@ -235,7 +235,7 @@
     `;
   }
 
-  fetch("progress.json?v=25")
+  fetch("progress.json?v=26")
     .then((r) => {
       if (!r.ok) throw new Error("Could not load Season Log");
       return r.json();
