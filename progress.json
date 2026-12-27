@@ -357,7 +357,10 @@
       "notes": "Casual 18-hole round in heavy wind. 50 out, 51 back. 14/18 near GIR (5/18 GIR), 38% scrambling, only 2 bad tee shots; 12 three-putts.",
       "score": 101,
       "par": 72,
-      "tees": "White"
+      "tees": "White",
+      "yards": 5902,
+      "rating": 67.5,
+      "slope": 119
     },
     {
       "date": "2026-12-22",
@@ -379,6 +382,18 @@
       "course": "GOLFTEC Tucson",
       "hours": 0.5,
       "notes": "30-minute practice session."
+    },
+    {
+      "date": "2026-12-26",
+      "type": "round",
+      "course": "San Ignacio Golf Club, Green Valley, AZ",
+      "notes": "Casual 18-hole round. 51 out, 45 back. No terrible tee shots, and the driver averaged about 231 yards total across 10 tracked drives (192 to 256 yards) on every par 4 and par 5. 14/18 near GIR (4/18 GIR), 15% scrambling, and 6 three-putts. Strong finish on the back nine with a 45, playing the last 11 holes at +10 with no triple bogeys. Short game and three-putts were the main scoring gap.",
+      "score": 96,
+      "par": 72,
+      "tees": "White",
+      "yards": 5902,
+      "rating": 67.5,
+      "slope": 119
     }
   ]
 }
