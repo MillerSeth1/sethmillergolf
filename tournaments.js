@@ -10,8 +10,6 @@
   const kpis = document.getElementById("schedule-kpis");
   if (!list) return;
 
-  const donateUrl = (document.querySelector("[data-donate]") || {}).href || "https://donate.stripe.com/dRm6oA3Uz8Kz8D2f3i9k40o";
-
   function escapeHtml(s) {
     return String(s || "")
       .replace(/&/g, "&amp;")
@@ -57,7 +55,6 @@
     events.forEach((ev) => {
       if (ev.status === "registered") counts.registered += 1;
       if (ev.status === "waitlisted") counts.waitlisted += 1;
-      if (!ev.sponsored) counts.open += 1;
     });
     if (kpis) {
       kpis.hidden = false;
@@ -71,30 +68,8 @@
       .map((ev) => {
         const status = ev.status && STATUS_LABEL[ev.status] ? ev.status : "not-entered";
         const statusLabel = STATUS_LABEL[status];
-        const sponsored = !!ev.sponsored;
-        const cost = formatCost(ev.cost, ev.costNote);
-        const label = String(ev.sponsorLabel || "").trim() || "Anonymous supporter";
         const classes = ["tourney", "is-" + status];
-        if (sponsored) classes.push("is-sponsored");
-        let action;
-        if (sponsored) {
-          action =
-            '<p class="tourney-sponsored">Sponsored, thank you</p>' +
-            '<p class="tourney-sponsor-label">' + escapeHtml(label) + "</p>";
-        } else {
-          const btnText = "Sponsor this tournament · " + cost.text;
-          const href = String(ev.paymentLink || "").trim();
-          if (href) {
-            action =
-              '<a class="btn btn-primary" href="' +
-              escapeHtml(href) +
-              '" rel="noopener noreferrer">' +
-              escapeHtml(btnText) +
-              "</a>";
-          } else {
-            action = '<p class="tourney-sponsor-label">Checkout is not available yet.</p>';
-          }
-        }
+        const cost = formatCost(ev.cost, ev.costNote);
         return (
           '<article class="' + classes.join(" ") + '" data-event="' + escapeHtml(ev.id || "") + '">' +
           '<p class="tourney-date">' + escapeHtml(formatDate(ev.date)) + "</p>" +
@@ -104,7 +79,6 @@
           "</div>" +
           '<span class="tourney-status is-' + status + '">' + escapeHtml(statusLabel) + "</span>" +
           '<p class="tourney-cost">' + cost.html + "</p>" +
-          '<div class="tourney-action">' + action + "</div>" +
           "</article>"
         );
       })

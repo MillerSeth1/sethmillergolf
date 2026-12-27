@@ -1,16 +1,11 @@
 (function () {
   // Single place to update live links, handles, and phone.
   // Leave any CONTACT_CONFIG value empty ("") to keep that slot hidden on the site.
-  const DONATE_URL = "https://donate.stripe.com/dRm6oA3Uz8Kz8D2f3i9k40o";
   const CONTACT_CONFIG = {
     instagram: "", // e.g. "https://instagram.com/sethmillergolf" or "@sethmillergolf"
     tiktok: "",    // e.g. "https://tiktok.com/@sethmillergolf" or "@sethmillergolf"
     phone: "",     // e.g. "(520) 555-0199"
   };
-
-  document.querySelectorAll("[data-donate]").forEach((a) => {
-    a.href = DONATE_URL;
-  });
 
   // Social links & phone slots (hidden until handles / number are filled in CONTACT_CONFIG)
   function normalizeSocialUrl(network, val) {
@@ -51,24 +46,6 @@
       el.hidden = true;
     }
   });
-
-  // Thank-you banner after Stripe redirects back with ?thanks=1
-  const banner = document.getElementById("thanks-banner");
-  if (banner && new URLSearchParams(window.location.search).get("thanks") === "1") {
-    banner.hidden = false;
-    document.body.classList.add("has-banner");
-    const setBannerH = () => document.documentElement.style.setProperty("--banner-h", banner.offsetHeight + "px");
-    setBannerH();
-    window.addEventListener("resize", setBannerH);
-    const close = banner.querySelector(".thanks-close");
-    if (close) close.addEventListener("click", () => {
-      banner.hidden = true;
-      document.body.classList.remove("has-banner");
-    });
-    if (window.history && window.history.replaceState) {
-      window.history.replaceState(null, "", window.location.pathname + window.location.hash);
-    }
-  }
 
   // Header: solid after scrolling past the top
   const header = document.querySelector("[data-header]");
@@ -146,25 +123,6 @@
     setInterval(tick, 1000);
   }
 
-  // Ledger snapshot on the home page
-  const snap = document.querySelector("[data-ledger-snap]");
-  if (snap) {
-    const money = (n) => Number(n).toLocaleString("en-US", { style: "currency", currency: "USD" });
-    fetch("ledger.json?v=8")
-      .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((d) => {
-        const sum = (rows) => (rows || []).reduce((s, r) => s + Number(r.amount || 0), 0);
-        snap.querySelector('[data-snap="in"]').textContent = money(sum(d.moneyIn));
-        snap.querySelector('[data-snap="out"]').textContent = money(sum(d.moneyOut));
-        if (d.lastUpdated) {
-          const [y, m, day] = d.lastUpdated.split("-").map(Number);
-          snap.querySelector('[data-snap="updated"]').textContent =
-            "Last updated " + new Date(y, m - 1, day).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
-        }
-      })
-      .catch(() => {});
-  }
-
   // Season Log snapshot on the home page
   const progSnap = document.querySelector("[data-progress-snap]");
   if (progSnap) {
@@ -215,36 +173,5 @@
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && !lightbox.hidden) closeLightbox();
     });
-  }
-
-
-  // Supporters wall (default Anonymous; names only when a donor opted in)
-  const wall = document.querySelector("[data-supporters-wall]");
-  if (wall) {
-    fetch("supporters.json?v=1")
-      .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((data) => {
-        const list = Array.isArray(data.supporters) ? data.supporters : [];
-        const visible = list.filter((s) => s && s.showName && String(s.name || "").trim());
-        if (!visible.length) {
-          wall.replaceChildren();
-          return;
-        }
-        wall.innerHTML =
-          "<ul class=\"supporters-list\">" +
-          visible
-            .map((s) => {
-              const name = String(s.name).trim()
-                .replace(/&/g, "&amp;")
-                .replace(/</g, "&lt;")
-                .replace(/>/g, "&gt;");
-              return "<li>" + name + "</li>";
-            })
-            .join("") +
-          "</ul>";
-      })
-      .catch(() => {
-        wall.innerHTML = "<p class=\"supporters-empty\">The supporter wall could not be loaded right now.</p>";
-      });
   }
 })();

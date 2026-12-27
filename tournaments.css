@@ -177,3 +177,17 @@
   .tourney-cost { text-align: left; font-size: 24px; }
   .schedule-pay-note { font-size: 15px; }
 }
+
+/* Schedule without sponsor buttons: four columns, cost aligned right. */
+.tourney { grid-template-columns: 10.75rem minmax(0, 1.2fr) 9rem 7.25rem; }
+.tourney-cost { justify-self: end; text-align: right; }
+@media (max-width: 1040px) {
+  .tourney {
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "date status"
+      "event event"
+      "cost cost";
+  }
+  .tourney-cost { justify-self: start; text-align: left; }
+}

@@ -141,7 +141,7 @@ for i, p in enumerate(posts):
         p.get("description", p["excerpt"]), f'{SITE}/blog/{p["slug"]}/', "article", main))
 
 # Blog link on the other site pages
-for name in ["index.html", "ledger.html", "season-log.html", "shop.html", "tournaments.html"]:
+for name in ["index.html", "season-log.html", "shop.html", "tournaments.html"]:
     f = ROOT / name
     t = f.read_text()
     n = add_nav(t, "")

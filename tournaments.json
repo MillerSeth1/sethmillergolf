@@ -9,9 +9,7 @@
       "city": "Tucson",
       "status": "waitlisted",
       "cost": 144,
-      "costNote": "",
-      "sponsored": false,
-      "paymentLink": "https://donate.stripe.com/fZu8wIcr54ujf1q1cs9k40M"
+      "costNote": ""
     },
     {
       "id": "sewailo",
@@ -20,9 +18,7 @@
       "city": "Tucson",
       "status": "registered",
       "cost": 134,
-      "costNote": "",
-      "sponsored": false,
-      "paymentLink": "https://donate.stripe.com/00weV64YDf8X5qQ9IY9k40N"
+      "costNote": ""
     },
     {
       "id": "gcu",
@@ -31,9 +27,7 @@
       "city": "Phoenix",
       "status": "registered",
       "cost": 130,
-      "costNote": "",
-      "sponsored": false,
-      "paymentLink": "https://donate.stripe.com/3cI6oAgHlf8XaLa4oE9k40O"
+      "costNote": ""
     },
     {
       "id": "palm-valley",
@@ -42,9 +36,7 @@
       "city": "Goodyear",
       "status": "registered",
       "cost": 160,
-      "costNote": "+ tax",
-      "sponsored": false,
-      "paymentLink": "https://donate.stripe.com/4gM6oA9eTe4TbPeaN29k40P"
+      "costNote": "+ tax"
     },
     {
       "id": "junior-national",
@@ -53,9 +45,7 @@
       "city": "Goodyear",
       "status": "registered",
       "cost": 91,
-      "costNote": "",
-      "sponsored": false,
-      "paymentLink": "https://donate.stripe.com/eVqeV69eTaSH7yYdZe9k40Q"
+      "costNote": ""
     },
     {
       "id": "falcon-dunes",
@@ -64,9 +54,7 @@
       "city": "Waddell",
       "status": "waitlisted",
       "cost": 127,
-      "costNote": "",
-      "sponsored": false,
-      "paymentLink": "https://donate.stripe.com/bJe8wIbn1f8Xf1qcVa9k40R"
+      "costNote": ""
     },
     {
       "id": "tubac",
@@ -75,9 +63,7 @@
       "city": "Tubac",
       "status": "registered",
       "cost": 153.25,
-      "costNote": "",
-      "sponsored": false,
-      "paymentLink": "https://donate.stripe.com/7sY3cogHl0e306wdZe9k40S"
+      "costNote": ""
     },
     {
       "id": "the-rim",
@@ -86,9 +72,7 @@
       "city": "Payson",
       "status": "full",
       "cost": 219.34,
-      "costNote": "",
-      "sponsored": false,
-      "paymentLink": "https://donate.stripe.com/8x27sEaiX5yn9H6dZe9k40T"
+      "costNote": ""
     },
     {
       "id": "chaparral-pines",
@@ -97,9 +81,7 @@
       "city": "Payson",
       "status": "waitlisted",
       "cost": 208.93,
-      "costNote": "",
-      "sponsored": false,
-      "paymentLink": "https://donate.stripe.com/eVqbIUcr5d0P7yYdZe9k40U"
+      "costNote": ""
     },
     {
       "id": "gallery-south",
@@ -108,9 +90,7 @@
       "city": "Marana",
       "status": "registered",
       "cost": 120,
-      "costNote": "",
-      "sponsored": false,
-      "paymentLink": "https://donate.stripe.com/8x2cMY0In8Kz5qQ3kA9k40V"
+      "costNote": ""
     },
     {
       "id": "kierland",
@@ -119,9 +99,7 @@
       "city": "Scottsdale",
       "status": "registered",
       "cost": 162,
-      "costNote": "",
-      "sponsored": false,
-      "paymentLink": "https://donate.stripe.com/bJecMYbn11i71aAf3i9k40W"
+      "costNote": ""
     },
     {
       "id": "tpc-champions-d1",
@@ -130,9 +108,7 @@
       "city": "Scottsdale",
       "status": "not-entered",
       "cost": 143.9,
-      "costNote": "",
-      "sponsored": false,
-      "paymentLink": "https://donate.stripe.com/14AaEQfDhgd1dXmf3i9k40X"
+      "costNote": ""
     },
     {
       "id": "tpc-champions-d2",
@@ -141,9 +117,7 @@
       "city": "Scottsdale",
       "status": "not-entered",
       "cost": 127,
-      "costNote": "",
-      "sponsored": false,
-      "paymentLink": "https://donate.stripe.com/eVqeV63Uz5yn3iIg7m9k40Y"
+      "costNote": ""
     },
     {
       "id": "grayhawk-talon",
@@ -152,9 +126,7 @@
       "city": "Scottsdale",
       "status": "not-entered",
       "cost": 212.71,
-      "costNote": "",
-      "sponsored": false,
-      "paymentLink": "https://donate.stripe.com/cNi7sE1MraSH2eEbR69k40Z"
+      "costNote": ""
     },
     {
       "id": "we-ko-pa-saguaro",
@@ -163,9 +135,7 @@
       "city": "Fort McDowell",
       "status": "registered",
       "cost": 117.65,
-      "costNote": "",
-      "sponsored": false,
-      "paymentLink": "https://donate.stripe.com/14AcMYezdaSH4mMdZe9k410"
+      "costNote": ""
     },
     {
       "id": "copper-canyon",
@@ -174,9 +144,7 @@
       "city": "Buckeye",
       "status": "registered",
       "cost": 85,
-      "costNote": "+ tax",
-      "sponsored": false,
-      "paymentLink": "https://donate.stripe.com/5kQ8wIezdgd16uUf3i9k411"
+      "costNote": "+ tax"
     }
   ]
 }
