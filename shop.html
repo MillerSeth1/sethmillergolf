@@ -12,9 +12,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Shop — Seth Miller Golf</title>
-  <meta name="description" content="Seth Miller Golf shop: polos, hats, tees and golf accessories, made to order and shipped free in the US." />
+  <meta name="description" content="Seth Miller Golf shop: approved designs on polos, tees, hoodies, hats, a visor, and tumblers. Coming soon." />
   <meta property="og:title" content="Shop — Seth Miller Golf" />
-  <meta property="og:description" content="Polos, hats, tees and golf accessories. Made to order." />
+  <meta property="og:description" content="Pick a design, then pick your gear. Coming soon." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://sethmillergolf.com/shop.html" />
   <meta property="og:image" content="https://sethmillergolf.com/assets/img/hero-course-v7.jpg" />
@@ -27,6 +27,31 @@
   <link rel="stylesheet" href="styles.css?v=24" />
   <link rel="stylesheet" href="shop.css?v=2" />
   <meta name="robots" content="noindex" />
+  <style>
+    .design-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .d-card { background: #fffaf2; border: 1px solid rgba(42, 26, 20, .12); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 14px 30px -26px rgba(42, 26, 20, .5); }
+    .d-media { position: relative; aspect-ratio: 1 / 1; background: #F1EDE4; }
+    .d-media img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .d-badge { position: absolute; left: 10px; top: 10px; background: #241610; color: #f6efe4; border-radius: 999px; padding: 6px 11px; font: 800 11px/1 var(--display); letter-spacing: .16em; text-transform: uppercase; }
+    .d-body { padding: 14px 14px 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .d-title { margin: 0; font: 800 24px/1.02 var(--display); text-transform: uppercase; color: var(--g800); }
+    .d-blurb { margin: 0; color: #5a463a; font-size: 14px; line-height: 1.4; }
+    .d-label { margin: 2px 0 0; font: 700 11px/1 var(--display); letter-spacing: .14em; text-transform: uppercase; color: #7a5a45; }
+    .d-pills, .d-sizes { display: flex; flex-wrap: wrap; gap: 6px; }
+    .d-pills button, .d-sizes button { border: 1px solid rgba(42, 26, 20, .25); background: #fff; color: var(--g800); border-radius: 999px; padding: 7px 11px; font: 600 12.5px/1 var(--body, Inter, sans-serif); cursor: pointer; }
+    .d-pills button[aria-pressed="true"], .d-sizes button[aria-pressed="true"] { background: var(--g800); color: var(--cream); border-color: var(--g800); }
+    .d-swatches { display: flex; flex-wrap: wrap; gap: 7px; }
+    .d-swatches button { width: 26px; height: 26px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(42, 26, 20, .35); cursor: pointer; padding: 0; }
+    .d-swatches button[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--terracotta, #a65d24); }
+    .d-picked { margin: 0; font-size: 13px; color: #5a463a; }
+    .d-price-row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-top: auto; }
+    .d-price { font: 900 28px/1 var(--display); color: var(--terracotta); }
+    .d-ship { margin: 0; font-size: 12.5px; color: #6b5547; }
+    .btn-soon { width: 100%; height: 42px; border: 0; border-radius: 8px; background: #8a8178; color: #fffaf2; font: 800 15px/1 var(--display); letter-spacing: .14em; text-transform: uppercase; cursor: not-allowed; }
+    .shop-soon-note { margin: 0 0 18px; color: #5a463a; font-size: 15px; }
+    @media (max-width: 980px) { .design-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 680px) { .design-grid { grid-template-columns: 1fr; } }
+  </style>
 </head>
 <body>
   <header class="site-header" data-header>
@@ -55,14 +80,14 @@
       <div class="wrap shop-hero-inner">
         <div>
           <p class="eyebrow">Seth Miller Golf</p>
-          <h1 class="display">The <span>shop.</span></h1>
+          <h1 class="display">Pick a design.<br /><span>Pick your gear.</span></h1>
         </div>
         <div>
-          <p class="shop-lead">Polos, hats, tees and on-course gear, stitched or printed to order and shipped free in the US.</p>
-          <p class="shop-lead shop-giveback">10% of merch proceeds is donated to veteran golf programs.</p>
+          <p class="shop-lead">Start with the design you want, then choose the garment, color, and size right on the card. The store is not open for orders yet.</p>
           <ul class="shop-facts">
+            <li>Coming soon</li>
             <li>Made to order</li>
-            <li>Free US shipping</li>
+            <li>US shipping &amp; tax added at checkout once the store opens</li>
           </ul>
         </div>
       </div>
@@ -70,11 +95,9 @@
 
     <section class="section-shop" id="shop">
       <div class="wrap">
-        <div class="shop-head"><h2 class="shop-h2">Apparel <span>&amp; hats</span></h2><p class="shop-sub">Pick a design and color, then check out securely with Stripe.</p></div>
-        <div class="shop-grid" data-shop-grid="apparel"></div>
-
-        <div class="shop-head"><h2 class="shop-h2">On the <span>course</span></h2><p class="shop-sub">Golf accessories with the same marks.</p></div>
-        <div class="shop-grid shop-grid-acc" data-shop-grid="acc"></div>
+        <div class="shop-head"><h2 class="shop-h2">Approved <span>designs</span></h2><p class="shop-sub">Prices are for the item only. US shipping and tax will be calculated at checkout once the store opens.</p></div>
+        <p class="shop-soon-note">Every item below is coming soon. There is no cart and no checkout on this page.</p>
+        <div class="design-grid" id="design-grid"></div>
       </div>
     </section>
   </main>
@@ -111,6 +134,75 @@
   </div>
 
   <script src="script.js?v=15"></script>
-  <script src="shop.js?v=3"></script>
+  <script>
+  const DESIGNS = [{"id": "az-color", "title": "AZ Flag + Saguaro & Pin — Full Color", "blurb": "The official mark in traditional Arizona flag colors, embroidered small on the left chest of the Adidas polo, and wrapped on the 20 oz tumbler.", "garments": [{"key": "polo", "label": "Polo", "blank": "Adidas Sport Polo A430 · left-chest embroidery", "price": 42, "sizes": ["S", "M", "L", "XL", "2XL"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/az-color__polo__black.webp"}, {"label": "Collegiate Navy", "hex": "#162d45", "img": "assets/shop/az-color__polo__collegiate-navy.webp"}, {"label": "Collegiate Royal", "hex": "#0b418a", "img": "assets/shop/az-color__polo__collegiate-royal.webp"}, {"label": "Grey Three", "hex": "#818181", "img": "assets/shop/az-color__polo__grey-three.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/az-color__polo__white.webp"}]}, {"key": "tumbler", "label": "Tumbler", "blank": "20 oz insulated tumbler · full color", "price": 28, "sizes": ["20 oz"], "colors": [{"label": "Navy", "hex": "#16324f", "img": "assets/shop/az-color__tumbler.webp"}]}]}, {"id": "az-sub", "title": "AZ Flag + Saguaro & Pin — Subdued Army OCP", "blurb": "The same mark in two-tone Army OCP, black and Bagby khaki tan, embroidered small on the left chest of the Adidas polo, and wrapped on the 20 oz tumbler.", "garments": [{"key": "polo", "label": "Polo", "blank": "Adidas Sport Polo A430 · left-chest embroidery", "price": 42, "sizes": ["S", "M", "L", "XL", "2XL"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/az-sub__polo__black.webp"}, {"label": "Collegiate Navy", "hex": "#162d45", "img": "assets/shop/az-sub__polo__collegiate-navy.webp"}, {"label": "Collegiate Royal", "hex": "#0b418a", "img": "assets/shop/az-sub__polo__collegiate-royal.webp"}, {"label": "Grey Three", "hex": "#818181", "img": "assets/shop/az-sub__polo__grey-three.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/az-sub__polo__white.webp"}]}, {"key": "tumbler", "label": "Tumbler", "blank": "20 oz insulated tumbler · subdued Army OCP", "price": 28, "sizes": ["20 oz"], "colors": [{"label": "Navy", "hex": "#16324f", "img": "assets/shop/az-sub__tumbler.webp"}]}]}, {"id": "whole-course", "title": "I Paid for the Whole Course", "blurb": "Bold circular pro-shop stamp for the golfer who plans to use every bit of the course.", "garments": [{"key": "tee", "label": "Tee", "blank": "Comfort Colors 1717 heavyweight tee", "price": 25, "sizes": ["S", "M", "L", "XL", "2XL", "3XL", "4XL"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/whole-course__tee__black.webp"}, {"label": "True Navy", "hex": "#1d2c4d", "img": "assets/shop/whole-course__tee__true-navy.webp"}, {"label": "Blue Spruce", "hex": "#3e5c52", "img": "assets/shop/whole-course__tee__blue-spruce.webp"}, {"label": "Pepper", "hex": "#4a4a48", "img": "assets/shop/whole-course__tee__pepper.webp"}, {"label": "Graphite", "hex": "#4e4a48", "img": "assets/shop/whole-course__tee__graphite.webp"}, {"label": "Espresso", "hex": "#5a4336", "img": "assets/shop/whole-course__tee__espresso.webp"}, {"label": "Denim", "hex": "#6d7380", "img": "assets/shop/whole-course__tee__denim.webp"}, {"label": "Sage", "hex": "#8a8a62", "img": "assets/shop/whole-course__tee__sage.webp"}, {"label": "Khaki", "hex": "#b7a98a", "img": "assets/shop/whole-course__tee__khaki.webp"}, {"label": "Ivory", "hex": "#efe6c8", "img": "assets/shop/whole-course__tee__ivory.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/whole-course__tee__white.webp"}]}, {"key": "hoodie", "label": "Hoodie", "blank": "Independent SS4500 hoodie", "price": 44, "sizes": ["S", "M", "L", "XL", "2XL"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/whole-course__hoodie__black.webp"}, {"label": "Classic Navy", "hex": "#1c2740", "img": "assets/shop/whole-course__hoodie__classic-navy.webp"}, {"label": "Alpine Green", "hex": "#1e3d32", "img": "assets/shop/whole-course__hoodie__alpine-green.webp"}, {"label": "Charcoal Heather", "hex": "#3a3a3a", "img": "assets/shop/whole-course__hoodie__charcoal-heather.webp"}, {"label": "Army", "hex": "#5c5a3a", "img": "assets/shop/whole-course__hoodie__army.webp"}, {"label": "Storm Blue", "hex": "#6d7c86", "img": "assets/shop/whole-course__hoodie__storm-blue.webp"}, {"label": "Sandstone", "hex": "#d2b48c", "img": "assets/shop/whole-course__hoodie__sandstone.webp"}, {"label": "Grey Heather", "hex": "#c5c6c8", "img": "assets/shop/whole-course__hoodie__grey-heather.webp"}, {"label": "Bone", "hex": "#e7dcc8", "img": "assets/shop/whole-course__hoodie__bone.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/whole-course__hoodie__white.webp"}]}, {"key": "dad", "label": "Dad Hat", "blank": "Yupoong 6245CM dad hat", "price": 26, "sizes": ["One size"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/whole-course__dad__black.webp"}, {"label": "Navy", "hex": "#1b2a4a", "img": "assets/shop/whole-course__dad__navy.webp"}, {"label": "Spruce", "hex": "#1f4a3a", "img": "assets/shop/whole-course__dad__spruce.webp"}, {"label": "Dark Grey", "hex": "#4a4a4a", "img": "assets/shop/whole-course__dad__dark-grey.webp"}, {"label": "Khaki", "hex": "#b7a98a", "img": "assets/shop/whole-course__dad__khaki.webp"}, {"label": "Stone", "hex": "#cfc3b0", "img": "assets/shop/whole-course__dad__stone.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/whole-course__dad__white.webp"}]}, {"key": "trk", "label": "Trucker", "blank": "Yupoong 6606 trucker hat", "price": 26, "sizes": ["One size"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/whole-course__trk__black.webp"}, {"label": "Navy", "hex": "#1b2a4a", "img": "assets/shop/whole-course__trk__navy.webp"}, {"label": "Evergreen", "hex": "#1f4d38", "img": "assets/shop/whole-course__trk__evergreen.webp"}, {"label": "Charcoal", "hex": "#4a4a4a", "img": "assets/shop/whole-course__trk__charcoal.webp"}, {"label": "Black/White", "hex": "#1a1a1a", "img": "assets/shop/whole-course__trk__black-white.webp"}, {"label": "Navy/White", "hex": "#1b2a4a", "img": "assets/shop/whole-course__trk__navy-white.webp"}, {"label": "Khaki", "hex": "#b7a98a", "img": "assets/shop/whole-course__trk__khaki.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/whole-course__trk__white.webp"}]}, {"key": "otto", "label": "Structured Cap", "blank": "Otto 31-069 structured cap", "price": 28, "sizes": ["One size"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/whole-course__otto__black.webp"}, {"label": "Black/Natural", "hex": "#d9cbb0", "img": "assets/shop/whole-course__otto__black-natural.webp"}, {"label": "Dark Green/Natural", "hex": "#d9cbb0", "img": "assets/shop/whole-course__otto__dark-green-natural.webp"}, {"label": "Navy/Natural", "hex": "#d9cbb0", "img": "assets/shop/whole-course__otto__navy-natural.webp"}, {"label": "Royal/Natural", "hex": "#d9cbb0", "img": "assets/shop/whole-course__otto__royal-natural.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/whole-course__otto__white.webp"}]}]}, {"id": "one-good-shot", "title": "One Good Shot", "blurb": "For the round that turns on one pure strike.", "garments": [{"key": "tee", "label": "Tee", "blank": "Comfort Colors 1717 heavyweight tee", "price": 25, "sizes": ["S", "M", "L", "XL", "2XL", "3XL", "4XL"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/one-good-shot__tee__black.webp"}, {"label": "True Navy", "hex": "#1d2c4d", "img": "assets/shop/one-good-shot__tee__true-navy.webp"}, {"label": "Blue Spruce", "hex": "#3e5c52", "img": "assets/shop/one-good-shot__tee__blue-spruce.webp"}, {"label": "Pepper", "hex": "#4a4a48", "img": "assets/shop/one-good-shot__tee__pepper.webp"}, {"label": "Graphite", "hex": "#4e4a48", "img": "assets/shop/one-good-shot__tee__graphite.webp"}, {"label": "Espresso", "hex": "#5a4336", "img": "assets/shop/one-good-shot__tee__espresso.webp"}, {"label": "Denim", "hex": "#6d7380", "img": "assets/shop/one-good-shot__tee__denim.webp"}, {"label": "Sage", "hex": "#8a8a62", "img": "assets/shop/one-good-shot__tee__sage.webp"}, {"label": "Khaki", "hex": "#b7a98a", "img": "assets/shop/one-good-shot__tee__khaki.webp"}, {"label": "Ivory", "hex": "#efe6c8", "img": "assets/shop/one-good-shot__tee__ivory.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/one-good-shot__tee__white.webp"}]}, {"key": "hoodie", "label": "Hoodie", "blank": "Independent SS4500 hoodie", "price": 44, "sizes": ["S", "M", "L", "XL", "2XL"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/one-good-shot__hoodie__black.webp"}, {"label": "Classic Navy", "hex": "#1c2740", "img": "assets/shop/one-good-shot__hoodie__classic-navy.webp"}, {"label": "Alpine Green", "hex": "#1e3d32", "img": "assets/shop/one-good-shot__hoodie__alpine-green.webp"}, {"label": "Charcoal Heather", "hex": "#3a3a3a", "img": "assets/shop/one-good-shot__hoodie__charcoal-heather.webp"}, {"label": "Army", "hex": "#5c5a3a", "img": "assets/shop/one-good-shot__hoodie__army.webp"}, {"label": "Storm Blue", "hex": "#6d7c86", "img": "assets/shop/one-good-shot__hoodie__storm-blue.webp"}, {"label": "Sandstone", "hex": "#d2b48c", "img": "assets/shop/one-good-shot__hoodie__sandstone.webp"}, {"label": "Grey Heather", "hex": "#c5c6c8", "img": "assets/shop/one-good-shot__hoodie__grey-heather.webp"}, {"label": "Bone", "hex": "#e7dcc8", "img": "assets/shop/one-good-shot__hoodie__bone.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/one-good-shot__hoodie__white.webp"}]}, {"key": "dad", "label": "Dad Hat", "blank": "Yupoong 6245CM dad hat", "price": 26, "sizes": ["One size"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/one-good-shot__dad__black.webp"}, {"label": "Navy", "hex": "#1b2a4a", "img": "assets/shop/one-good-shot__dad__navy.webp"}, {"label": "Spruce", "hex": "#1f4a3a", "img": "assets/shop/one-good-shot__dad__spruce.webp"}, {"label": "Dark Grey", "hex": "#4a4a4a", "img": "assets/shop/one-good-shot__dad__dark-grey.webp"}, {"label": "Khaki", "hex": "#b7a98a", "img": "assets/shop/one-good-shot__dad__khaki.webp"}, {"label": "Stone", "hex": "#cfc3b0", "img": "assets/shop/one-good-shot__dad__stone.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/one-good-shot__dad__white.webp"}]}, {"key": "trk", "label": "Trucker", "blank": "Yupoong 6606 trucker hat", "price": 26, "sizes": ["One size"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/one-good-shot__trk__black.webp"}, {"label": "Navy", "hex": "#1b2a4a", "img": "assets/shop/one-good-shot__trk__navy.webp"}, {"label": "Evergreen", "hex": "#1f4d38", "img": "assets/shop/one-good-shot__trk__evergreen.webp"}, {"label": "Charcoal", "hex": "#4a4a4a", "img": "assets/shop/one-good-shot__trk__charcoal.webp"}, {"label": "Black/White", "hex": "#1a1a1a", "img": "assets/shop/one-good-shot__trk__black-white.webp"}, {"label": "Navy/White", "hex": "#1b2a4a", "img": "assets/shop/one-good-shot__trk__navy-white.webp"}, {"label": "Khaki", "hex": "#b7a98a", "img": "assets/shop/one-good-shot__trk__khaki.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/one-good-shot__trk__white.webp"}]}, {"key": "otto", "label": "Structured Cap", "blank": "Otto 31-069 structured cap", "price": 28, "sizes": ["One size"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/one-good-shot__otto__black.webp"}, {"label": "Black/Natural", "hex": "#d9cbb0", "img": "assets/shop/one-good-shot__otto__black-natural.webp"}, {"label": "Dark Green/Natural", "hex": "#d9cbb0", "img": "assets/shop/one-good-shot__otto__dark-green-natural.webp"}, {"label": "Navy/Natural", "hex": "#d9cbb0", "img": "assets/shop/one-good-shot__otto__navy-natural.webp"}, {"label": "Royal/Natural", "hex": "#d9cbb0", "img": "assets/shop/one-good-shot__otto__royal-natural.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/one-good-shot__otto__white.webp"}]}]}, {"id": "free-drop", "title": "Free Drop", "blurb": "Desert golf, stitched on a black visor.", "garments": [{"key": "visor", "label": "Visor", "blank": "Flexfit 8110 visor", "price": 26, "sizes": ["One size"], "colors": [{"label": "Black", "hex": "#282828", "img": "assets/shop/free-drop__visor__black.webp"}]}]}];
+  const state = {};
+  DESIGNS.forEach(d => {
+    const g = d.garments[0];
+    state[d.id] = { g: g.key, c: 0, size: g.sizes.includes('L') ? 'L' : g.sizes[0] };
+  });
+
+  function garmentOf(d) {
+    return d.garments.find(g => g.key === state[d.id].g) || d.garments[0];
+  }
+
+  function render() {
+    const grid = document.getElementById('design-grid');
+    grid.innerHTML = DESIGNS.map(d => {
+      const s = state[d.id];
+      const g = garmentOf(d);
+      if (s.c >= g.colors.length) s.c = 0;
+      if (!g.sizes.includes(s.size)) s.size = g.sizes.includes('L') ? 'L' : g.sizes[0];
+      const color = g.colors[s.c];
+      const garments = d.garments.map(x => `<button type="button" data-g="${x.key}" aria-pressed="${x.key===g.key}">${x.label}</button>`).join('');
+      const swatches = g.colors.map((c, i) => `<button type="button" data-c="${i}" aria-pressed="${i===s.c}" aria-label="${c.label}" title="${c.label}" style="background:${c.hex}"></button>`).join('');
+      const sizes = g.sizes.map(sz => `<button type="button" data-size="${sz}" aria-pressed="${sz===s.size}">${sz}</button>`).join('');
+      return `<article class="d-card" data-id="${d.id}">
+        <div class="d-media">
+          <span class="d-badge">Coming Soon</span>
+          <img src="${color.img}" alt="${d.title} on ${g.label}, ${color.label}" width="900" height="900" loading="lazy" />
+        </div>
+        <div class="d-body">
+          <h3 class="d-title">${d.title}</h3>
+          <p class="d-blurb">${d.blurb}</p>
+          <p class="d-label">Garment</p>
+          <div class="d-pills">${garments}</div>
+          <p class="d-label">Color</p>
+          <div class="d-swatches">${swatches}</div>
+          <p class="d-picked">${g.blank} · ${color.label}</p>
+          <p class="d-label">Size</p>
+          <div class="d-sizes">${sizes}</div>
+          <div class="d-price-row">
+            <span class="d-price">$${g.price}</span>
+            <p class="d-ship">US shipping &amp; tax calculated at checkout once the store opens</p>
+          </div>
+          <button type="button" class="btn-soon" disabled>Coming Soon</button>
+        </div>
+      </article>`;
+    }).join('');
+  }
+
+  document.getElementById('design-grid').addEventListener('click', (e) => {
+    const card = e.target.closest('.d-card');
+    if (!card) return;
+    const d = DESIGNS.find(x => x.id === card.dataset.id);
+    const s = state[d.id];
+    const gb = e.target.closest('[data-g]');
+    if (gb) {
+      s.g = gb.dataset.g;
+      s.c = 0;
+      const g = garmentOf(d);
+      s.size = g.sizes.includes('L') ? 'L' : g.sizes[0];
+      render();
+      return;
+    }
+    const cb = e.target.closest('[data-c]');
+    if (cb) { s.c = Number(cb.dataset.c); render(); return; }
+    const sb = e.target.closest('[data-size]');
+    if (sb) { s.size = sb.dataset.size; render(); }
+  });
+
+  render();
+  </script>
 </body>
 </html>
