@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <polygon points="300,56 542,168 542,432 300,544 58,432 58,168" fill="none" stroke="#F6EDE0" stroke-width="8" stroke-linejoin="round"/>
+  <polygon points="300,74 526,178 526,422 300,526 74,422 74,178" fill="none" stroke="#D4894A" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="300" y="198" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2.8" fill="#D4894A">17 HOLES OF CHAOS · 1 PURE STRIKE</text>
+  <text x="300" y="294" text-anchor="middle" font-family="Big Shoulders Display, Arial Narrow, sans-serif" font-size="96" font-weight="900" letter-spacing="3" fill="#F6EDE0">ONE GOOD</text>
+  <text x="300" y="382" text-anchor="middle" font-family="Big Shoulders Display, Arial Narrow, sans-serif" font-size="96" font-weight="900" letter-spacing="5" fill="#D4894A">SHOT</text>
+  <line x1="185" y1="406" x2="415" y2="406" stroke="#F6EDE0" stroke-width="2.2" opacity="0.55"/>
+  <text x="300" y="438" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#F6EDE0" opacity="0.88">SEE YOU NEXT SATURDAY</text>
+</svg>

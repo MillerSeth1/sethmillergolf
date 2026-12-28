@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect x="44" y="84" width="512" height="432" rx="18" fill="none" stroke="#F6EDE0" stroke-width="7"/>
+  <rect x="60" y="100" width="480" height="400" rx="10" fill="none" stroke="#D4894A" stroke-width="2.5"/>
+  <text x="300" y="218" text-anchor="middle" font-family="Big Shoulders Display, Arial Narrow, sans-serif" font-size="86" font-weight="900" letter-spacing="3" fill="#F6EDE0">WALK BY FAITH</text>
+  <line x1="118" y1="258" x2="262" y2="258" stroke="#D4894A" stroke-width="3.5"/>
+  <polygon points="300,242 316,258 300,274 284,258" fill="#D4894A"/>
+  <line x1="338" y1="258" x2="482" y2="258" stroke="#D4894A" stroke-width="3.5"/>
+  <text x="300" y="346" text-anchor="middle" font-family="Big Shoulders Display, Arial Narrow, sans-serif" font-size="56" font-weight="800" letter-spacing="2.5" fill="#D4894A">STILL PRAYING FOR PAR</text>
+  <line x1="184" y1="386" x2="416" y2="386" stroke="#F6EDE0" stroke-width="2" opacity="0.45"/>
+  <text x="300" y="434" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="5" fill="#F6EDE0" opacity="0.88">2 CORINTHIANS 5:7 · KJV</text>
+</svg>

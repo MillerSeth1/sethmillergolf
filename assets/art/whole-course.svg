@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <circle cx="300" cy="300" r="244" fill="none" stroke="#F6EDE0" stroke-width="8"/>
+  <circle cx="300" cy="300" r="228" fill="none" stroke="#D4894A" stroke-width="2.5"/>
+  <text x="300" y="182" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="7" fill="#D4894A">I PAID FOR</text>
+  <text x="300" y="274" text-anchor="middle" font-family="Big Shoulders Display, Arial Narrow, sans-serif" font-size="96" font-weight="900" letter-spacing="3" fill="#F6EDE0">THE WHOLE</text>
+  <text x="300" y="360" text-anchor="middle" font-family="Big Shoulders Display, Arial Narrow, sans-serif" font-size="96" font-weight="900" letter-spacing="4" fill="#D4894A">COURSE</text>
+  <!-- Clean minimal zigzag ball path across fairway to pin -->
+  <polyline points="148,418 228,392 268,434 352,394 422,420" fill="none" stroke="#F6EDE0" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="148" cy="418" r="7" fill="#D4894A"/>
+  <line x1="422" y1="422" x2="422" y2="378" stroke="#F6EDE0" stroke-width="4.5" stroke-linecap="round"/>
+  <polygon points="424,378 456,390 424,402" fill="#D4894A"/>
+  <text x="300" y="476" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="4" fill="#F6EDE0" opacity="0.82">I'M GONNA USE ALL OF IT</text>
+</svg>

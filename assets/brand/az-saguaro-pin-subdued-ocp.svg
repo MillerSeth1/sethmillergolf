@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1400" height="1400">
+  <defs>
+    <clipPath id="az-clip">
+      <polygon points="845.29,90.00 845.29,910.00 602.42,910.00 462.14,856.12 154.71,742.04 165.86,709.55 189.46,704.01 196.01,691.33 189.46,664.39 173.07,663.60 165.20,609.73 189.46,589.13 192.74,567.73 188.14,533.67 202.56,508.32 221.57,498.81 235.99,479.80 212.40,459.20 196.01,421.17 176.34,397.40 176.34,379.18 183.56,359.37 180.94,332.44 171.10,304.71 163.89,219.94 207.81,214.39 222.23,231.82 234.03,231.02 246.49,206.46 246.49,90.00" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer Patch Border Stack: Deep OCP Olive outer rim + crisp Coyote Tan merrowed trim -->
+  <polygon points="845.29,90.00 845.29,910.00 602.42,910.00 462.14,856.12 154.71,742.04 165.86,709.55 189.46,704.01 196.01,691.33 189.46,664.39 173.07,663.60 165.20,609.73 189.46,589.13 192.74,567.73 188.14,533.67 202.56,508.32 221.57,498.81 235.99,479.80 212.40,459.20 196.01,421.17 176.34,397.40 176.34,379.18 183.56,359.37 180.94,332.44 171.10,304.71 163.89,219.94 207.81,214.39 222.23,231.82 234.03,231.02 246.49,206.46 246.49,90.00" fill="#242B1D" stroke="#242B1D" stroke-width="58" stroke-linejoin="round" />
+  <polygon points="845.29,90.00 845.29,910.00 602.42,910.00 462.14,856.12 154.71,742.04 165.86,709.55 189.46,704.01 196.01,691.33 189.46,664.39 173.07,663.60 165.20,609.73 189.46,589.13 192.74,567.73 188.14,533.67 202.56,508.32 221.57,498.81 235.99,479.80 212.40,459.20 196.01,421.17 176.34,397.40 176.34,379.18 183.56,359.37 180.94,332.44 171.10,304.71 163.89,219.94 207.81,214.39 222.23,231.82 234.03,231.02 246.49,206.46 246.49,90.00" fill="#C4B08B" stroke="#C4B08B" stroke-width="44" stroke-linejoin="round" />
+  <polygon points="845.29,90.00 845.29,910.00 602.42,910.00 462.14,856.12 154.71,742.04 165.86,709.55 189.46,704.01 196.01,691.33 189.46,664.39 173.07,663.60 165.20,609.73 189.46,589.13 192.74,567.73 188.14,533.67 202.56,508.32 221.57,498.81 235.99,479.80 212.40,459.20 196.01,421.17 176.34,397.40 176.34,379.18 183.56,359.37 180.94,332.44 171.10,304.71 163.89,219.94 207.81,214.39 222.23,231.82 234.03,231.02 246.49,206.46 246.49,90.00" fill="#242B1D" stroke="#242B1D" stroke-width="10" stroke-linejoin="round" />
+
+  <!-- Traditional Arizona Flag clipped precisely to the accurate state polygon -->
+  <g clip-path="url(#az-clip)">
+    <rect x="0" y="495.90" width="1000" height="504.10" fill="#2E3524" />
+    <rect x="0" y="0" width="1000" height="496.90" fill="#4B5338" />
+    <polygon points="517.26,495.90 -582.73,497.44 -550.40,231.16" fill="#4B5338" />
+    <polygon points="517.26,495.90 -551.14,234.14 -456.02,-16.65" fill="#A68B5B" />
+    <polygon points="517.26,495.90 -457.45,-13.94 -305.08,-234.68" fill="#4B5338" />
+    <polygon points="517.26,495.90 -307.12,-232.38 -106.34,-410.25" fill="#A68B5B" />
+    <polygon points="517.26,495.90 -108.87,-408.51 128.64,-533.16" fill="#4B5338" />
+    <polygon points="517.26,495.90 125.76,-532.07 386.20,-596.26" fill="#A68B5B" />
+    <polygon points="517.26,495.90 383.15,-595.89 651.38,-595.89" fill="#4B5338" />
+    <polygon points="517.26,495.90 648.33,-596.26 908.77,-532.07" fill="#A68B5B" />
+    <polygon points="517.26,495.90 905.89,-533.16 1143.40,-408.51" fill="#4B5338" />
+    <polygon points="517.26,495.90 1140.87,-410.25 1341.64,-232.38" fill="#A68B5B" />
+    <polygon points="517.26,495.90 1339.61,-234.68 1491.98,-13.94" fill="#4B5338" />
+    <polygon points="517.26,495.90 1490.55,-16.65 1585.67,234.14" fill="#A68B5B" />
+    <polygon points="517.26,495.90 1584.93,231.16 1617.26,497.44" fill="#4B5338" />
+    <rect x="0" y="495.90" width="1000" height="504.10" fill="#2E3524" />
+
+    <!-- Golf Element Layer (in lower Liberty Blue field, clear of copper star) -->
+    
+    <g id="saguaro-and-pin">
+      <!-- Sleek unified desert-fairway ground contour -->
+      <path d="M 304,792 Q 515,760 806,832" fill="none" stroke="#C4B08B" stroke-width="9.5" stroke-linecap="round" />
+
+      <!-- Sculpted Minimal Sonoran Saguaro Silhouette (solid, grounded cleanly on contour) -->
+      <g>
+        <!-- Main tapered trunk rooted cleanly into the ground contour -->
+        <path d="M 370.0,786.0
+                 L 373.0,632.0
+                 A 15 15 0 0 1 403.0,632.0
+                 L 406.0,786.0 Z"
+              fill="#C4B08B" />
+        <!-- Left arm (lower, authentic rounded Sonoran curve) -->
+        <path d="M 376.0,718.0
+                 L 350.0,718.0
+                 Q 328.0,718.0 328.0,696.0
+                 L 328.0,656.0"
+              fill="none" stroke="#C4B08B" stroke-width="23" stroke-linecap="round" stroke-linejoin="round" />
+        <!-- Right arm (higher, classic asymmetric Sonoran silhouette) -->
+        <path d="M 400.0,690.0
+                 L 424.0,690.0
+                 Q 444.0,690.0 444.0,670.0
+                 L 444.0,634.0"
+              fill="none" stroke="#C4B08B" stroke-width="21" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+
+      <!-- Upright Golf Pin & Cup on lower-right -->
+      <ellipse cx="696.0" cy="816.0" rx="43" ry="13" fill="#C4B08B" />
+      <ellipse cx="696.0" cy="816.0" rx="24" ry="7" fill="#2E3524" />
+      <line x1="696.0" y1="817.0" x2="696.0" y2="602.0" stroke="#C4B08B" stroke-width="11" stroke-linecap="round" />
+      <circle cx="696.0" cy="599.5" r="6.5" fill="#C4B08B" />
+      <path d="M 699.0,604.0
+               C 734.0,596.0 764.0,624.0 800.0,628.0
+               C 768.0,646.0 738.0,668.0 699.0,666.0 Z"
+            fill="#C4B08B" />
+    </g>
+
+    <!-- Official Copper 5-Pointed Star centered on the horizon -->
+    <polygon points="517.26,381.90 542.86,460.67 625.68,460.67 558.68,509.36 584.27,588.13 517.26,539.44 450.26,588.13 475.85,509.36 408.84,460.67 491.67,460.67" fill="#C4B08B" />
+  </g>
+</svg>
