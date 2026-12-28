@@ -30,7 +30,7 @@
   <style>
     .design-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
     .d-card { background: #fffaf2; border: 1px solid rgba(42, 26, 20, .12); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 14px 30px -26px rgba(42, 26, 20, .5); }
-    .d-media { position: relative; aspect-ratio: 1 / 1; background: #F1EDE4; }
+    .d-media { position: relative; aspect-ratio: 1 / 1; background: #F1ECE4; }
     .d-media img { width: 100%; height: 100%; object-fit: contain; display: block; }
     .d-badge { position: absolute; left: 10px; top: 10px; background: #241610; color: #f6efe4; border-radius: 999px; padding: 6px 11px; font: 800 11px/1 var(--display); letter-spacing: .16em; text-transform: uppercase; }
     .d-body { padding: 14px 14px 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
@@ -135,7 +135,1003 @@
 
   <script src="script.js?v=15"></script>
   <script>
-  const DESIGNS = [{"id": "az-color", "title": "AZ Flag + Saguaro & Pin — Full Color", "blurb": "The official mark in traditional Arizona flag colors, embroidered small on the left chest of the Adidas polo, and wrapped on the 20 oz tumbler.", "garments": [{"key": "polo", "label": "Polo", "blank": "Adidas Sport Polo A430 · left-chest embroidery", "price": 42, "sizes": ["S", "M", "L", "XL", "2XL"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/az-color__polo__black.webp"}, {"label": "Collegiate Navy", "hex": "#162d45", "img": "assets/shop/az-color__polo__collegiate-navy.webp"}, {"label": "Collegiate Royal", "hex": "#0b418a", "img": "assets/shop/az-color__polo__collegiate-royal.webp"}, {"label": "Grey Three", "hex": "#818181", "img": "assets/shop/az-color__polo__grey-three.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/az-color__polo__white.webp"}]}, {"key": "tumbler", "label": "Tumbler", "blank": "20 oz insulated tumbler · full color", "price": 28, "sizes": ["20 oz"], "colors": [{"label": "Navy", "hex": "#16324f", "img": "assets/shop/az-color__tumbler.webp"}]}]}, {"id": "az-sub", "title": "AZ Flag + Saguaro & Pin — Subdued Army OCP", "blurb": "The same mark in two-tone Army OCP, black and Bagby khaki tan, embroidered small on the left chest of the Adidas polo, and wrapped on the 20 oz tumbler.", "garments": [{"key": "polo", "label": "Polo", "blank": "Adidas Sport Polo A430 · left-chest embroidery", "price": 42, "sizes": ["S", "M", "L", "XL", "2XL"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/az-sub__polo__black.webp"}, {"label": "Collegiate Navy", "hex": "#162d45", "img": "assets/shop/az-sub__polo__collegiate-navy.webp"}, {"label": "Collegiate Royal", "hex": "#0b418a", "img": "assets/shop/az-sub__polo__collegiate-royal.webp"}, {"label": "Grey Three", "hex": "#818181", "img": "assets/shop/az-sub__polo__grey-three.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/az-sub__polo__white.webp"}]}, {"key": "tumbler", "label": "Tumbler", "blank": "20 oz insulated tumbler · subdued Army OCP", "price": 28, "sizes": ["20 oz"], "colors": [{"label": "Navy", "hex": "#16324f", "img": "assets/shop/az-sub__tumbler.webp"}]}]}, {"id": "whole-course", "title": "I Paid for the Whole Course", "blurb": "Bold circular pro-shop stamp for the golfer who plans to use every bit of the course.", "garments": [{"key": "tee", "label": "Tee", "blank": "Comfort Colors 1717 heavyweight tee", "price": 25, "sizes": ["S", "M", "L", "XL", "2XL", "3XL", "4XL"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/whole-course__tee__black.webp"}, {"label": "True Navy", "hex": "#1d2c4d", "img": "assets/shop/whole-course__tee__true-navy.webp"}, {"label": "Blue Spruce", "hex": "#3e5c52", "img": "assets/shop/whole-course__tee__blue-spruce.webp"}, {"label": "Pepper", "hex": "#4a4a48", "img": "assets/shop/whole-course__tee__pepper.webp"}, {"label": "Graphite", "hex": "#4e4a48", "img": "assets/shop/whole-course__tee__graphite.webp"}, {"label": "Espresso", "hex": "#5a4336", "img": "assets/shop/whole-course__tee__espresso.webp"}, {"label": "Denim", "hex": "#6d7380", "img": "assets/shop/whole-course__tee__denim.webp"}, {"label": "Sage", "hex": "#8a8a62", "img": "assets/shop/whole-course__tee__sage.webp"}, {"label": "Khaki", "hex": "#b7a98a", "img": "assets/shop/whole-course__tee__khaki.webp"}, {"label": "Ivory", "hex": "#efe6c8", "img": "assets/shop/whole-course__tee__ivory.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/whole-course__tee__white.webp"}]}, {"key": "hoodie", "label": "Hoodie", "blank": "Independent SS4500 hoodie", "price": 44, "sizes": ["S", "M", "L", "XL", "2XL"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/whole-course__hoodie__black.webp"}, {"label": "Classic Navy", "hex": "#1c2740", "img": "assets/shop/whole-course__hoodie__classic-navy.webp"}, {"label": "Alpine Green", "hex": "#1e3d32", "img": "assets/shop/whole-course__hoodie__alpine-green.webp"}, {"label": "Charcoal Heather", "hex": "#3a3a3a", "img": "assets/shop/whole-course__hoodie__charcoal-heather.webp"}, {"label": "Army", "hex": "#5c5a3a", "img": "assets/shop/whole-course__hoodie__army.webp"}, {"label": "Storm Blue", "hex": "#6d7c86", "img": "assets/shop/whole-course__hoodie__storm-blue.webp"}, {"label": "Sandstone", "hex": "#d2b48c", "img": "assets/shop/whole-course__hoodie__sandstone.webp"}, {"label": "Grey Heather", "hex": "#c5c6c8", "img": "assets/shop/whole-course__hoodie__grey-heather.webp"}, {"label": "Bone", "hex": "#e7dcc8", "img": "assets/shop/whole-course__hoodie__bone.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/whole-course__hoodie__white.webp"}]}, {"key": "dad", "label": "Dad Hat", "blank": "Yupoong 6245CM dad hat", "price": 26, "sizes": ["One size"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/whole-course__dad__black.webp"}, {"label": "Navy", "hex": "#1b2a4a", "img": "assets/shop/whole-course__dad__navy.webp"}, {"label": "Spruce", "hex": "#1f4a3a", "img": "assets/shop/whole-course__dad__spruce.webp"}, {"label": "Dark Grey", "hex": "#4a4a4a", "img": "assets/shop/whole-course__dad__dark-grey.webp"}, {"label": "Khaki", "hex": "#b7a98a", "img": "assets/shop/whole-course__dad__khaki.webp"}, {"label": "Stone", "hex": "#cfc3b0", "img": "assets/shop/whole-course__dad__stone.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/whole-course__dad__white.webp"}]}, {"key": "trk", "label": "Trucker", "blank": "Yupoong 6606 trucker hat", "price": 26, "sizes": ["One size"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/whole-course__trk__black.webp"}, {"label": "Navy", "hex": "#1b2a4a", "img": "assets/shop/whole-course__trk__navy.webp"}, {"label": "Evergreen", "hex": "#1f4d38", "img": "assets/shop/whole-course__trk__evergreen.webp"}, {"label": "Charcoal", "hex": "#4a4a4a", "img": "assets/shop/whole-course__trk__charcoal.webp"}, {"label": "Black/White", "hex": "#1a1a1a", "img": "assets/shop/whole-course__trk__black-white.webp"}, {"label": "Navy/White", "hex": "#1b2a4a", "img": "assets/shop/whole-course__trk__navy-white.webp"}, {"label": "Khaki", "hex": "#b7a98a", "img": "assets/shop/whole-course__trk__khaki.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/whole-course__trk__white.webp"}]}, {"key": "otto", "label": "Structured Cap", "blank": "Otto 31-069 structured cap", "price": 28, "sizes": ["One size"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/whole-course__otto__black.webp"}, {"label": "Black/Natural", "hex": "#d9cbb0", "img": "assets/shop/whole-course__otto__black-natural.webp"}, {"label": "Dark Green/Natural", "hex": "#d9cbb0", "img": "assets/shop/whole-course__otto__dark-green-natural.webp"}, {"label": "Navy/Natural", "hex": "#d9cbb0", "img": "assets/shop/whole-course__otto__navy-natural.webp"}, {"label": "Royal/Natural", "hex": "#d9cbb0", "img": "assets/shop/whole-course__otto__royal-natural.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/whole-course__otto__white.webp"}]}]}, {"id": "one-good-shot", "title": "One Good Shot", "blurb": "For the round that turns on one pure strike.", "garments": [{"key": "tee", "label": "Tee", "blank": "Comfort Colors 1717 heavyweight tee", "price": 25, "sizes": ["S", "M", "L", "XL", "2XL", "3XL", "4XL"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/one-good-shot__tee__black.webp"}, {"label": "True Navy", "hex": "#1d2c4d", "img": "assets/shop/one-good-shot__tee__true-navy.webp"}, {"label": "Blue Spruce", "hex": "#3e5c52", "img": "assets/shop/one-good-shot__tee__blue-spruce.webp"}, {"label": "Pepper", "hex": "#4a4a48", "img": "assets/shop/one-good-shot__tee__pepper.webp"}, {"label": "Graphite", "hex": "#4e4a48", "img": "assets/shop/one-good-shot__tee__graphite.webp"}, {"label": "Espresso", "hex": "#5a4336", "img": "assets/shop/one-good-shot__tee__espresso.webp"}, {"label": "Denim", "hex": "#6d7380", "img": "assets/shop/one-good-shot__tee__denim.webp"}, {"label": "Sage", "hex": "#8a8a62", "img": "assets/shop/one-good-shot__tee__sage.webp"}, {"label": "Khaki", "hex": "#b7a98a", "img": "assets/shop/one-good-shot__tee__khaki.webp"}, {"label": "Ivory", "hex": "#efe6c8", "img": "assets/shop/one-good-shot__tee__ivory.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/one-good-shot__tee__white.webp"}]}, {"key": "hoodie", "label": "Hoodie", "blank": "Independent SS4500 hoodie", "price": 44, "sizes": ["S", "M", "L", "XL", "2XL"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/one-good-shot__hoodie__black.webp"}, {"label": "Classic Navy", "hex": "#1c2740", "img": "assets/shop/one-good-shot__hoodie__classic-navy.webp"}, {"label": "Alpine Green", "hex": "#1e3d32", "img": "assets/shop/one-good-shot__hoodie__alpine-green.webp"}, {"label": "Charcoal Heather", "hex": "#3a3a3a", "img": "assets/shop/one-good-shot__hoodie__charcoal-heather.webp"}, {"label": "Army", "hex": "#5c5a3a", "img": "assets/shop/one-good-shot__hoodie__army.webp"}, {"label": "Storm Blue", "hex": "#6d7c86", "img": "assets/shop/one-good-shot__hoodie__storm-blue.webp"}, {"label": "Sandstone", "hex": "#d2b48c", "img": "assets/shop/one-good-shot__hoodie__sandstone.webp"}, {"label": "Grey Heather", "hex": "#c5c6c8", "img": "assets/shop/one-good-shot__hoodie__grey-heather.webp"}, {"label": "Bone", "hex": "#e7dcc8", "img": "assets/shop/one-good-shot__hoodie__bone.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/one-good-shot__hoodie__white.webp"}]}, {"key": "dad", "label": "Dad Hat", "blank": "Yupoong 6245CM dad hat", "price": 26, "sizes": ["One size"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/one-good-shot__dad__black.webp"}, {"label": "Navy", "hex": "#1b2a4a", "img": "assets/shop/one-good-shot__dad__navy.webp"}, {"label": "Spruce", "hex": "#1f4a3a", "img": "assets/shop/one-good-shot__dad__spruce.webp"}, {"label": "Dark Grey", "hex": "#4a4a4a", "img": "assets/shop/one-good-shot__dad__dark-grey.webp"}, {"label": "Khaki", "hex": "#b7a98a", "img": "assets/shop/one-good-shot__dad__khaki.webp"}, {"label": "Stone", "hex": "#cfc3b0", "img": "assets/shop/one-good-shot__dad__stone.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/one-good-shot__dad__white.webp"}]}, {"key": "trk", "label": "Trucker", "blank": "Yupoong 6606 trucker hat", "price": 26, "sizes": ["One size"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/one-good-shot__trk__black.webp"}, {"label": "Navy", "hex": "#1b2a4a", "img": "assets/shop/one-good-shot__trk__navy.webp"}, {"label": "Evergreen", "hex": "#1f4d38", "img": "assets/shop/one-good-shot__trk__evergreen.webp"}, {"label": "Charcoal", "hex": "#4a4a4a", "img": "assets/shop/one-good-shot__trk__charcoal.webp"}, {"label": "Black/White", "hex": "#1a1a1a", "img": "assets/shop/one-good-shot__trk__black-white.webp"}, {"label": "Navy/White", "hex": "#1b2a4a", "img": "assets/shop/one-good-shot__trk__navy-white.webp"}, {"label": "Khaki", "hex": "#b7a98a", "img": "assets/shop/one-good-shot__trk__khaki.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/one-good-shot__trk__white.webp"}]}, {"key": "otto", "label": "Structured Cap", "blank": "Otto 31-069 structured cap", "price": 28, "sizes": ["One size"], "colors": [{"label": "Black", "hex": "#1f1f1f", "img": "assets/shop/one-good-shot__otto__black.webp"}, {"label": "Black/Natural", "hex": "#d9cbb0", "img": "assets/shop/one-good-shot__otto__black-natural.webp"}, {"label": "Dark Green/Natural", "hex": "#d9cbb0", "img": "assets/shop/one-good-shot__otto__dark-green-natural.webp"}, {"label": "Navy/Natural", "hex": "#d9cbb0", "img": "assets/shop/one-good-shot__otto__navy-natural.webp"}, {"label": "Royal/Natural", "hex": "#d9cbb0", "img": "assets/shop/one-good-shot__otto__royal-natural.webp"}, {"label": "White", "hex": "#efefef", "img": "assets/shop/one-good-shot__otto__white.webp"}]}]}, {"id": "free-drop", "title": "Free Drop", "blurb": "Desert golf, stitched on a black visor.", "garments": [{"key": "visor", "label": "Visor", "blank": "Flexfit 8110 visor", "price": 26, "sizes": ["One size"], "colors": [{"label": "Black", "hex": "#282828", "img": "assets/shop/free-drop__visor__black.webp"}]}]}];
+  const DESIGNS = [
+  {
+    "id": "az-color",
+    "title": "AZ Flag + Saguaro & Pin — Full Color",
+    "blurb": "The official mark in traditional Arizona flag colors, embroidered small on the left chest of the Adidas polo, and wrapped on the 20 oz tumbler.",
+    "garments": [
+      {
+        "key": "polo",
+        "label": "Polo",
+        "blank": "Adidas Sport Polo A430 · left-chest embroidery",
+        "price": 42,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#1f1f1f",
+            "img": "assets/shop/az-color__polo__black.webp?v=2"
+          },
+          {
+            "label": "Collegiate Navy",
+            "hex": "#162d45",
+            "img": "assets/shop/az-color__polo__collegiate-navy.webp?v=2"
+          },
+          {
+            "label": "Collegiate Royal",
+            "hex": "#0b418a",
+            "img": "assets/shop/az-color__polo__collegiate-royal.webp?v=2"
+          },
+          {
+            "label": "Grey Three",
+            "hex": "#818181",
+            "img": "assets/shop/az-color__polo__grey-three.webp?v=2"
+          },
+          {
+            "label": "White",
+            "hex": "#efefef",
+            "img": "assets/shop/az-color__polo__white.webp?v=2"
+          }
+        ]
+      },
+      {
+        "key": "tumbler",
+        "label": "Tumbler",
+        "blank": "20 oz insulated tumbler · full color",
+        "price": 28,
+        "sizes": [
+          "20 oz"
+        ],
+        "colors": [
+          {
+            "label": "Navy",
+            "hex": "#16324f",
+            "img": "assets/shop/az-color__tumbler.webp?v=2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "az-sub",
+    "title": "AZ Flag + Saguaro & Pin — Subdued Army OCP",
+    "blurb": "The same mark in two-tone Army OCP, black and Bagby khaki tan, embroidered small on the left chest of the Adidas polo, and wrapped on the 20 oz tumbler.",
+    "garments": [
+      {
+        "key": "polo",
+        "label": "Polo",
+        "blank": "Adidas Sport Polo A430 · left-chest embroidery",
+        "price": 42,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#1f1f1f",
+            "img": "assets/shop/az-sub__polo__black.webp?v=2"
+          },
+          {
+            "label": "Collegiate Navy",
+            "hex": "#162d45",
+            "img": "assets/shop/az-sub__polo__collegiate-navy.webp?v=2"
+          },
+          {
+            "label": "Collegiate Royal",
+            "hex": "#0b418a",
+            "img": "assets/shop/az-sub__polo__collegiate-royal.webp?v=2"
+          },
+          {
+            "label": "Grey Three",
+            "hex": "#818181",
+            "img": "assets/shop/az-sub__polo__grey-three.webp?v=2"
+          },
+          {
+            "label": "White",
+            "hex": "#efefef",
+            "img": "assets/shop/az-sub__polo__white.webp?v=2"
+          }
+        ]
+      },
+      {
+        "key": "tumbler",
+        "label": "Tumbler",
+        "blank": "20 oz insulated tumbler · subdued Army OCP",
+        "price": 28,
+        "sizes": [
+          "20 oz"
+        ],
+        "colors": [
+          {
+            "label": "Navy",
+            "hex": "#16324f",
+            "img": "assets/shop/az-sub__tumbler.webp?v=2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "whole-course",
+    "title": "I Paid for the Whole Course",
+    "blurb": "Bold circular pro-shop stamp for the golfer who plans to use every bit of the course.",
+    "garments": [
+      {
+        "key": "tee",
+        "label": "Tee",
+        "blank": "Comfort Colors 1717 heavyweight tee",
+        "price": 25,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#1f1f1f",
+            "img": "assets/shop/whole-course__tee__black.webp?v=2"
+          },
+          {
+            "label": "True Navy",
+            "hex": "#1d2c4d",
+            "img": "assets/shop/whole-course__tee__true-navy.webp?v=2"
+          },
+          {
+            "label": "Blue Spruce",
+            "hex": "#3e5c52",
+            "img": "assets/shop/whole-course__tee__blue-spruce.webp?v=2"
+          },
+          {
+            "label": "Pepper",
+            "hex": "#4a4a48",
+            "img": "assets/shop/whole-course__tee__pepper.webp?v=2"
+          },
+          {
+            "label": "Graphite",
+            "hex": "#4e4a48",
+            "img": "assets/shop/whole-course__tee__graphite.webp?v=2"
+          },
+          {
+            "label": "Espresso",
+            "hex": "#5a4336",
+            "img": "assets/shop/whole-course__tee__espresso.webp?v=2"
+          },
+          {
+            "label": "Denim",
+            "hex": "#6d7380",
+            "img": "assets/shop/whole-course__tee__denim.webp?v=2"
+          },
+          {
+            "label": "Sage",
+            "hex": "#8a8a62",
+            "img": "assets/shop/whole-course__tee__sage.webp?v=2"
+          },
+          {
+            "label": "Khaki",
+            "hex": "#b7a98a",
+            "img": "assets/shop/whole-course__tee__khaki.webp?v=2"
+          },
+          {
+            "label": "Ivory",
+            "hex": "#efe6c8",
+            "img": "assets/shop/whole-course__tee__ivory.webp?v=2"
+          },
+          {
+            "label": "White",
+            "hex": "#efefef",
+            "img": "assets/shop/whole-course__tee__white.webp?v=2"
+          }
+        ]
+      },
+      {
+        "key": "hoodie",
+        "label": "Hoodie",
+        "blank": "Independent SS4500 hoodie",
+        "price": 44,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#1f1f1f",
+            "img": "assets/shop/whole-course__hoodie__black.webp?v=2"
+          },
+          {
+            "label": "Classic Navy",
+            "hex": "#1c2740",
+            "img": "assets/shop/whole-course__hoodie__classic-navy.webp?v=2"
+          },
+          {
+            "label": "Alpine Green",
+            "hex": "#1e3d32",
+            "img": "assets/shop/whole-course__hoodie__alpine-green.webp?v=2"
+          },
+          {
+            "label": "Charcoal Heather",
+            "hex": "#3a3a3a",
+            "img": "assets/shop/whole-course__hoodie__charcoal-heather.webp?v=2"
+          },
+          {
+            "label": "Army",
+            "hex": "#5c5a3a",
+            "img": "assets/shop/whole-course__hoodie__army.webp?v=2"
+          },
+          {
+            "label": "Storm Blue",
+            "hex": "#6d7c86",
+            "img": "assets/shop/whole-course__hoodie__storm-blue.webp?v=2"
+          },
+          {
+            "label": "Sandstone",
+            "hex": "#d2b48c",
+            "img": "assets/shop/whole-course__hoodie__sandstone.webp?v=2"
+          },
+          {
+            "label": "Grey Heather",
+            "hex": "#c5c6c8",
+            "img": "assets/shop/whole-course__hoodie__grey-heather.webp?v=2"
+          },
+          {
+            "label": "Bone",
+            "hex": "#e7dcc8",
+            "img": "assets/shop/whole-course__hoodie__bone.webp?v=2"
+          },
+          {
+            "label": "White",
+            "hex": "#efefef",
+            "img": "assets/shop/whole-course__hoodie__white.webp?v=2"
+          }
+        ]
+      },
+      {
+        "key": "dad",
+        "label": "Dad Hat",
+        "blank": "Yupoong 6245CM dad hat",
+        "price": 26,
+        "sizes": [
+          "One size"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#1f1f1f",
+            "img": "assets/shop/whole-course__dad__black.webp?v=2"
+          },
+          {
+            "label": "Navy",
+            "hex": "#1b2a4a",
+            "img": "assets/shop/whole-course__dad__navy.webp?v=2"
+          },
+          {
+            "label": "Spruce",
+            "hex": "#1f4a3a",
+            "img": "assets/shop/whole-course__dad__spruce.webp?v=2"
+          },
+          {
+            "label": "Dark Grey",
+            "hex": "#4a4a4a",
+            "img": "assets/shop/whole-course__dad__dark-grey.webp?v=2"
+          },
+          {
+            "label": "Khaki",
+            "hex": "#b7a98a",
+            "img": "assets/shop/whole-course__dad__khaki.webp?v=2"
+          },
+          {
+            "label": "Stone",
+            "hex": "#cfc3b0",
+            "img": "assets/shop/whole-course__dad__stone.webp?v=2"
+          },
+          {
+            "label": "White",
+            "hex": "#efefef",
+            "img": "assets/shop/whole-course__dad__white.webp?v=2"
+          }
+        ]
+      },
+      {
+        "key": "trk",
+        "label": "Trucker",
+        "blank": "Yupoong 6606 trucker hat",
+        "price": 26,
+        "sizes": [
+          "One size"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#1f1f1f",
+            "img": "assets/shop/whole-course__trk__black.webp?v=2"
+          },
+          {
+            "label": "Navy",
+            "hex": "#1b2a4a",
+            "img": "assets/shop/whole-course__trk__navy.webp?v=2"
+          },
+          {
+            "label": "Evergreen",
+            "hex": "#1f4d38",
+            "img": "assets/shop/whole-course__trk__evergreen.webp?v=2"
+          },
+          {
+            "label": "Charcoal",
+            "hex": "#4a4a4a",
+            "img": "assets/shop/whole-course__trk__charcoal.webp?v=2"
+          },
+          {
+            "label": "Black/White",
+            "hex": "#1a1a1a",
+            "img": "assets/shop/whole-course__trk__black-white.webp?v=2"
+          },
+          {
+            "label": "Navy/White",
+            "hex": "#1b2a4a",
+            "img": "assets/shop/whole-course__trk__navy-white.webp?v=2"
+          },
+          {
+            "label": "Khaki",
+            "hex": "#b7a98a",
+            "img": "assets/shop/whole-course__trk__khaki.webp?v=2"
+          },
+          {
+            "label": "White",
+            "hex": "#efefef",
+            "img": "assets/shop/whole-course__trk__white.webp?v=2"
+          }
+        ]
+      },
+      {
+        "key": "otto",
+        "label": "Structured Cap",
+        "blank": "Otto 31-069 structured cap",
+        "price": 28,
+        "sizes": [
+          "One size"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#1f1f1f",
+            "img": "assets/shop/whole-course__otto__black.webp?v=2"
+          },
+          {
+            "label": "Black/Natural",
+            "hex": "#d9cbb0",
+            "img": "assets/shop/whole-course__otto__black-natural.webp?v=2"
+          },
+          {
+            "label": "Dark Green/Natural",
+            "hex": "#d9cbb0",
+            "img": "assets/shop/whole-course__otto__dark-green-natural.webp?v=2"
+          },
+          {
+            "label": "Navy/Natural",
+            "hex": "#d9cbb0",
+            "img": "assets/shop/whole-course__otto__navy-natural.webp?v=2"
+          },
+          {
+            "label": "Royal/Natural",
+            "hex": "#d9cbb0",
+            "img": "assets/shop/whole-course__otto__royal-natural.webp?v=2"
+          },
+          {
+            "label": "White",
+            "hex": "#efefef",
+            "img": "assets/shop/whole-course__otto__white.webp?v=2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "one-good-shot",
+    "title": "One Good Shot",
+    "blurb": "For the round that turns on one pure strike.",
+    "garments": [
+      {
+        "key": "tee",
+        "label": "Tee",
+        "blank": "Comfort Colors 1717 heavyweight tee",
+        "price": 25,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#1f1f1f",
+            "img": "assets/shop/one-good-shot__tee__black.webp?v=2"
+          },
+          {
+            "label": "True Navy",
+            "hex": "#1d2c4d",
+            "img": "assets/shop/one-good-shot__tee__true-navy.webp?v=2"
+          },
+          {
+            "label": "Blue Spruce",
+            "hex": "#3e5c52",
+            "img": "assets/shop/one-good-shot__tee__blue-spruce.webp?v=2"
+          },
+          {
+            "label": "Pepper",
+            "hex": "#4a4a48",
+            "img": "assets/shop/one-good-shot__tee__pepper.webp?v=2"
+          },
+          {
+            "label": "Graphite",
+            "hex": "#4e4a48",
+            "img": "assets/shop/one-good-shot__tee__graphite.webp?v=2"
+          },
+          {
+            "label": "Espresso",
+            "hex": "#5a4336",
+            "img": "assets/shop/one-good-shot__tee__espresso.webp?v=2"
+          },
+          {
+            "label": "Denim",
+            "hex": "#6d7380",
+            "img": "assets/shop/one-good-shot__tee__denim.webp?v=2"
+          },
+          {
+            "label": "Sage",
+            "hex": "#8a8a62",
+            "img": "assets/shop/one-good-shot__tee__sage.webp?v=2"
+          },
+          {
+            "label": "Khaki",
+            "hex": "#b7a98a",
+            "img": "assets/shop/one-good-shot__tee__khaki.webp?v=2"
+          },
+          {
+            "label": "Ivory",
+            "hex": "#efe6c8",
+            "img": "assets/shop/one-good-shot__tee__ivory.webp?v=2"
+          },
+          {
+            "label": "White",
+            "hex": "#efefef",
+            "img": "assets/shop/one-good-shot__tee__white.webp?v=2"
+          }
+        ]
+      },
+      {
+        "key": "hoodie",
+        "label": "Hoodie",
+        "blank": "Independent SS4500 hoodie",
+        "price": 44,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#1f1f1f",
+            "img": "assets/shop/one-good-shot__hoodie__black.webp?v=2"
+          },
+          {
+            "label": "Classic Navy",
+            "hex": "#1c2740",
+            "img": "assets/shop/one-good-shot__hoodie__classic-navy.webp?v=2"
+          },
+          {
+            "label": "Alpine Green",
+            "hex": "#1e3d32",
+            "img": "assets/shop/one-good-shot__hoodie__alpine-green.webp?v=2"
+          },
+          {
+            "label": "Charcoal Heather",
+            "hex": "#3a3a3a",
+            "img": "assets/shop/one-good-shot__hoodie__charcoal-heather.webp?v=2"
+          },
+          {
+            "label": "Army",
+            "hex": "#5c5a3a",
+            "img": "assets/shop/one-good-shot__hoodie__army.webp?v=2"
+          },
+          {
+            "label": "Storm Blue",
+            "hex": "#6d7c86",
+            "img": "assets/shop/one-good-shot__hoodie__storm-blue.webp?v=2"
+          },
+          {
+            "label": "Sandstone",
+            "hex": "#d2b48c",
+            "img": "assets/shop/one-good-shot__hoodie__sandstone.webp?v=2"
+          },
+          {
+            "label": "Grey Heather",
+            "hex": "#c5c6c8",
+            "img": "assets/shop/one-good-shot__hoodie__grey-heather.webp?v=2"
+          },
+          {
+            "label": "Bone",
+            "hex": "#e7dcc8",
+            "img": "assets/shop/one-good-shot__hoodie__bone.webp?v=2"
+          },
+          {
+            "label": "White",
+            "hex": "#efefef",
+            "img": "assets/shop/one-good-shot__hoodie__white.webp?v=2"
+          }
+        ]
+      },
+      {
+        "key": "dad",
+        "label": "Dad Hat",
+        "blank": "Yupoong 6245CM dad hat",
+        "price": 26,
+        "sizes": [
+          "One size"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#1f1f1f",
+            "img": "assets/shop/one-good-shot__dad__black.webp?v=2"
+          },
+          {
+            "label": "Navy",
+            "hex": "#1b2a4a",
+            "img": "assets/shop/one-good-shot__dad__navy.webp?v=2"
+          },
+          {
+            "label": "Spruce",
+            "hex": "#1f4a3a",
+            "img": "assets/shop/one-good-shot__dad__spruce.webp?v=2"
+          },
+          {
+            "label": "Dark Grey",
+            "hex": "#4a4a4a",
+            "img": "assets/shop/one-good-shot__dad__dark-grey.webp?v=2"
+          },
+          {
+            "label": "Khaki",
+            "hex": "#b7a98a",
+            "img": "assets/shop/one-good-shot__dad__khaki.webp?v=2"
+          },
+          {
+            "label": "Stone",
+            "hex": "#cfc3b0",
+            "img": "assets/shop/one-good-shot__dad__stone.webp?v=2"
+          },
+          {
+            "label": "White",
+            "hex": "#efefef",
+            "img": "assets/shop/one-good-shot__dad__white.webp?v=2"
+          }
+        ]
+      },
+      {
+        "key": "trk",
+        "label": "Trucker",
+        "blank": "Yupoong 6606 trucker hat",
+        "price": 26,
+        "sizes": [
+          "One size"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#1f1f1f",
+            "img": "assets/shop/one-good-shot__trk__black.webp?v=2"
+          },
+          {
+            "label": "Navy",
+            "hex": "#1b2a4a",
+            "img": "assets/shop/one-good-shot__trk__navy.webp?v=2"
+          },
+          {
+            "label": "Evergreen",
+            "hex": "#1f4d38",
+            "img": "assets/shop/one-good-shot__trk__evergreen.webp?v=2"
+          },
+          {
+            "label": "Charcoal",
+            "hex": "#4a4a4a",
+            "img": "assets/shop/one-good-shot__trk__charcoal.webp?v=2"
+          },
+          {
+            "label": "Black/White",
+            "hex": "#1a1a1a",
+            "img": "assets/shop/one-good-shot__trk__black-white.webp?v=2"
+          },
+          {
+            "label": "Navy/White",
+            "hex": "#1b2a4a",
+            "img": "assets/shop/one-good-shot__trk__navy-white.webp?v=2"
+          },
+          {
+            "label": "Khaki",
+            "hex": "#b7a98a",
+            "img": "assets/shop/one-good-shot__trk__khaki.webp?v=2"
+          },
+          {
+            "label": "White",
+            "hex": "#efefef",
+            "img": "assets/shop/one-good-shot__trk__white.webp?v=2"
+          }
+        ]
+      },
+      {
+        "key": "otto",
+        "label": "Structured Cap",
+        "blank": "Otto 31-069 structured cap",
+        "price": 28,
+        "sizes": [
+          "One size"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#1f1f1f",
+            "img": "assets/shop/one-good-shot__otto__black.webp?v=2"
+          },
+          {
+            "label": "Black/Natural",
+            "hex": "#d9cbb0",
+            "img": "assets/shop/one-good-shot__otto__black-natural.webp?v=2"
+          },
+          {
+            "label": "Dark Green/Natural",
+            "hex": "#d9cbb0",
+            "img": "assets/shop/one-good-shot__otto__dark-green-natural.webp?v=2"
+          },
+          {
+            "label": "Navy/Natural",
+            "hex": "#d9cbb0",
+            "img": "assets/shop/one-good-shot__otto__navy-natural.webp?v=2"
+          },
+          {
+            "label": "Royal/Natural",
+            "hex": "#d9cbb0",
+            "img": "assets/shop/one-good-shot__otto__royal-natural.webp?v=2"
+          },
+          {
+            "label": "White",
+            "hex": "#efefef",
+            "img": "assets/shop/one-good-shot__otto__white.webp?v=2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "walk-by-faith",
+    "title": "Walk by Faith",
+    "blurb": "Walk by faith, still praying for par — 2 Corinthians 5:7 (KJV). Vintage pro-shop badge on heavyweight tees, hoodies, and three hat styles.",
+    "garments": [
+      {
+        "key": "tee",
+        "label": "Tee",
+        "blank": "Comfort Colors 1717 heavyweight tee",
+        "price": 25,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#1f1f1f",
+            "img": "assets/shop/walk-by-faith__tee__black.webp?v=2"
+          },
+          {
+            "label": "True Navy",
+            "hex": "#1d2c4d",
+            "img": "assets/shop/walk-by-faith__tee__true-navy.webp?v=2"
+          },
+          {
+            "label": "Blue Spruce",
+            "hex": "#3e5c52",
+            "img": "assets/shop/walk-by-faith__tee__blue-spruce.webp?v=2"
+          },
+          {
+            "label": "Pepper",
+            "hex": "#4a4a48",
+            "img": "assets/shop/walk-by-faith__tee__pepper.webp?v=2"
+          },
+          {
+            "label": "Graphite",
+            "hex": "#4e4a48",
+            "img": "assets/shop/walk-by-faith__tee__graphite.webp?v=2"
+          },
+          {
+            "label": "Espresso",
+            "hex": "#5a4336",
+            "img": "assets/shop/walk-by-faith__tee__espresso.webp?v=2"
+          },
+          {
+            "label": "Denim",
+            "hex": "#6d7380",
+            "img": "assets/shop/walk-by-faith__tee__denim.webp?v=2"
+          },
+          {
+            "label": "Sage",
+            "hex": "#8a8a62",
+            "img": "assets/shop/walk-by-faith__tee__sage.webp?v=2"
+          },
+          {
+            "label": "Khaki",
+            "hex": "#b7a98a",
+            "img": "assets/shop/walk-by-faith__tee__khaki.webp?v=2"
+          },
+          {
+            "label": "Ivory",
+            "hex": "#efe6c8",
+            "img": "assets/shop/walk-by-faith__tee__ivory.webp?v=2"
+          },
+          {
+            "label": "White",
+            "hex": "#efefef",
+            "img": "assets/shop/walk-by-faith__tee__white.webp?v=2"
+          }
+        ]
+      },
+      {
+        "key": "hoodie",
+        "label": "Hoodie",
+        "blank": "Independent SS4500 hoodie",
+        "price": 44,
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#1f1f1f",
+            "img": "assets/shop/walk-by-faith__hoodie__black.webp?v=2"
+          },
+          {
+            "label": "Classic Navy",
+            "hex": "#1c2740",
+            "img": "assets/shop/walk-by-faith__hoodie__classic-navy.webp?v=2"
+          },
+          {
+            "label": "Alpine Green",
+            "hex": "#1e3d32",
+            "img": "assets/shop/walk-by-faith__hoodie__alpine-green.webp?v=2"
+          },
+          {
+            "label": "Charcoal Heather",
+            "hex": "#3a3a3a",
+            "img": "assets/shop/walk-by-faith__hoodie__charcoal-heather.webp?v=2"
+          },
+          {
+            "label": "Army",
+            "hex": "#5c5a3a",
+            "img": "assets/shop/walk-by-faith__hoodie__army.webp?v=2"
+          },
+          {
+            "label": "Storm Blue",
+            "hex": "#6d7c86",
+            "img": "assets/shop/walk-by-faith__hoodie__storm-blue.webp?v=2"
+          },
+          {
+            "label": "Sandstone",
+            "hex": "#d2b48c",
+            "img": "assets/shop/walk-by-faith__hoodie__sandstone.webp?v=2"
+          },
+          {
+            "label": "Grey Heather",
+            "hex": "#c5c6c8",
+            "img": "assets/shop/walk-by-faith__hoodie__grey-heather.webp?v=2"
+          },
+          {
+            "label": "Bone",
+            "hex": "#e7dcc8",
+            "img": "assets/shop/walk-by-faith__hoodie__bone.webp?v=2"
+          },
+          {
+            "label": "White",
+            "hex": "#efefef",
+            "img": "assets/shop/walk-by-faith__hoodie__white.webp?v=2"
+          }
+        ]
+      },
+      {
+        "key": "dad",
+        "label": "Dad Hat",
+        "blank": "Yupoong 6245CM dad hat",
+        "price": 26,
+        "sizes": [
+          "One size"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#1f1f1f",
+            "img": "assets/shop/walk-by-faith__dad__black.webp?v=2"
+          },
+          {
+            "label": "Navy",
+            "hex": "#1b2a4a",
+            "img": "assets/shop/walk-by-faith__dad__navy.webp?v=2"
+          },
+          {
+            "label": "Spruce",
+            "hex": "#1f4a3a",
+            "img": "assets/shop/walk-by-faith__dad__spruce.webp?v=2"
+          },
+          {
+            "label": "Dark Grey",
+            "hex": "#4a4a4a",
+            "img": "assets/shop/walk-by-faith__dad__dark-grey.webp?v=2"
+          },
+          {
+            "label": "Khaki",
+            "hex": "#b7a98a",
+            "img": "assets/shop/walk-by-faith__dad__khaki.webp?v=2"
+          },
+          {
+            "label": "Stone",
+            "hex": "#cfc3b0",
+            "img": "assets/shop/walk-by-faith__dad__stone.webp?v=2"
+          },
+          {
+            "label": "White",
+            "hex": "#efefef",
+            "img": "assets/shop/walk-by-faith__dad__white.webp?v=2"
+          }
+        ]
+      },
+      {
+        "key": "trk",
+        "label": "Trucker",
+        "blank": "Yupoong 6606 trucker hat",
+        "price": 26,
+        "sizes": [
+          "One size"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#1f1f1f",
+            "img": "assets/shop/walk-by-faith__trk__black.webp?v=2"
+          },
+          {
+            "label": "Navy",
+            "hex": "#1b2a4a",
+            "img": "assets/shop/walk-by-faith__trk__navy.webp?v=2"
+          },
+          {
+            "label": "Evergreen",
+            "hex": "#1f4d38",
+            "img": "assets/shop/walk-by-faith__trk__evergreen.webp?v=2"
+          },
+          {
+            "label": "Charcoal",
+            "hex": "#4a4a4a",
+            "img": "assets/shop/walk-by-faith__trk__charcoal.webp?v=2"
+          },
+          {
+            "label": "Black/White",
+            "hex": "#1a1a1a",
+            "img": "assets/shop/walk-by-faith__trk__black-white.webp?v=2"
+          },
+          {
+            "label": "Navy/White",
+            "hex": "#1b2a4a",
+            "img": "assets/shop/walk-by-faith__trk__navy-white.webp?v=2"
+          },
+          {
+            "label": "Khaki",
+            "hex": "#b7a98a",
+            "img": "assets/shop/walk-by-faith__trk__khaki.webp?v=2"
+          },
+          {
+            "label": "White",
+            "hex": "#efefef",
+            "img": "assets/shop/walk-by-faith__trk__white.webp?v=2"
+          }
+        ]
+      },
+      {
+        "key": "otto",
+        "label": "Structured Cap",
+        "blank": "Otto 31-069 structured cap",
+        "price": 28,
+        "sizes": [
+          "One size"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#1f1f1f",
+            "img": "assets/shop/walk-by-faith__otto__black.webp?v=2"
+          },
+          {
+            "label": "Black/Natural",
+            "hex": "#d9cbb0",
+            "img": "assets/shop/walk-by-faith__otto__black-natural.webp?v=2"
+          },
+          {
+            "label": "Dark Green/Natural",
+            "hex": "#d9cbb0",
+            "img": "assets/shop/walk-by-faith__otto__dark-green-natural.webp?v=2"
+          },
+          {
+            "label": "Navy/Natural",
+            "hex": "#d9cbb0",
+            "img": "assets/shop/walk-by-faith__otto__navy-natural.webp?v=2"
+          },
+          {
+            "label": "Royal/Natural",
+            "hex": "#d9cbb0",
+            "img": "assets/shop/walk-by-faith__otto__royal-natural.webp?v=2"
+          },
+          {
+            "label": "White",
+            "hex": "#efefef",
+            "img": "assets/shop/walk-by-faith__otto__white.webp?v=2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "free-drop",
+    "title": "Free Drop",
+    "blurb": "Desert golf, stitched on a black visor.",
+    "garments": [
+      {
+        "key": "visor",
+        "label": "Visor",
+        "blank": "Flexfit 8110 visor",
+        "price": 26,
+        "sizes": [
+          "One size"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#282828",
+            "img": "assets/shop/free-drop__visor__black.webp?v=2"
+          }
+        ]
+      }
+    ]
+  }
+];
   const state = {};
   DESIGNS.forEach(d => {
     const g = d.garments[0];
@@ -160,7 +1156,7 @@
       return `<article class="d-card" data-id="${d.id}">
         <div class="d-media">
           <span class="d-badge">Coming Soon</span>
-          <img src="${color.img}" alt="${d.title} on ${g.label}, ${color.label}" width="900" height="900" loading="lazy" />
+          <img src="${color.img}" alt="${d.title} on ${g.label}, ${color.label}" width="1024" height="1024" loading="lazy" />
         </div>
         <div class="d-body">
           <h3 class="d-title">${d.title}</h3>
