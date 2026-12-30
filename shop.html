@@ -198,6 +198,73 @@
             "img": "assets/shop/az-color__polo__white.webp?v=2"
           }
         ]
+      },
+      {
+        "key": "columbia-jacket",
+        "label": "Columbia Jacket",
+        "blank": "Men's Columbia Soft Shell Jacket | Ascender 212483 · right-chest embroidery",
+        "price": 109,
+        "sizePrices": {
+          "S": 109,
+          "M": 109,
+          "L": 109,
+          "XL": 109,
+          "2XL": 111,
+          "3XL": 113,
+          "4XL": 115
+        },
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#000000",
+            "img": "assets/shop/az-color__columbia-jacket__black.webp?v=1",
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "2XL",
+              "3XL",
+              "4XL"
+            ]
+          },
+          {
+            "label": "Collegiate Navy",
+            "hex": "#1e2a36",
+            "img": "assets/shop/az-color__columbia-jacket__collegiate-navy.webp?v=1",
+            "sizes": [
+              "M",
+              "L",
+              "XL",
+              "2XL",
+              "4XL"
+            ]
+          },
+          {
+            "label": "Graphite",
+            "hex": "#4f4f4f",
+            "img": "assets/shop/az-color__columbia-jacket__graphite.webp?v=1",
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "2XL",
+              "3XL",
+              "4XL"
+            ]
+          }
+        ],
+        "blurb": "The official mark in traditional Arizona flag colors, embroidered small on the right chest of the Columbia soft shell jacket."
       }
     ]
   },
@@ -245,6 +312,73 @@
             "img": "assets/shop/az-sub__polo__white.webp?v=2"
           }
         ]
+      },
+      {
+        "key": "columbia-jacket",
+        "label": "Columbia Jacket",
+        "blank": "Men's Columbia Soft Shell Jacket | Ascender 212483 · right-chest embroidery",
+        "price": 109,
+        "sizePrices": {
+          "S": 109,
+          "M": 109,
+          "L": 109,
+          "XL": 109,
+          "2XL": 111,
+          "3XL": 113,
+          "4XL": 115
+        },
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "2XL",
+          "3XL",
+          "4XL"
+        ],
+        "colors": [
+          {
+            "label": "Black",
+            "hex": "#000000",
+            "img": "assets/shop/az-sub__columbia-jacket__black.webp?v=1",
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "2XL",
+              "3XL",
+              "4XL"
+            ]
+          },
+          {
+            "label": "Collegiate Navy",
+            "hex": "#1e2a36",
+            "img": "assets/shop/az-sub__columbia-jacket__collegiate-navy.webp?v=1",
+            "sizes": [
+              "M",
+              "L",
+              "XL",
+              "2XL",
+              "4XL"
+            ]
+          },
+          {
+            "label": "Graphite",
+            "hex": "#4f4f4f",
+            "img": "assets/shop/az-sub__columbia-jacket__graphite.webp?v=1",
+            "sizes": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "2XL",
+              "3XL",
+              "4XL"
+            ]
+          }
+        ],
+        "blurb": "The same mark in two-tone Army OCP, embroidered small on the right chest of the Columbia soft shell jacket."
       }
     ]
   },
@@ -2087,11 +2221,13 @@
       const s = state[d.id];
       const g = garmentOf(d);
       if (s.c >= g.colors.length) s.c = 0;
-      if (!g.sizes.includes(s.size)) s.size = g.sizes.includes('L') ? 'L' : g.sizes[0];
       const color = g.colors[s.c];
+      const availableSizes = color.sizes || g.sizes;
+      if (!availableSizes.includes(s.size)) s.size = availableSizes.includes('L') ? 'L' : availableSizes[0];
+      const price = g.sizePrices && g.sizePrices[s.size] != null ? g.sizePrices[s.size] : g.price;
       const garments = d.garments.map(x => `<button type="button" data-g="${x.key}" aria-pressed="${x.key===g.key}">${x.label}</button>`).join('');
       const swatches = g.colors.map((c, i) => `<button type="button" data-c="${i}" aria-pressed="${i===s.c}" aria-label="${c.label}" title="${c.label}" style="background:${c.hex}"></button>`).join('');
-      const sizes = g.sizes.map(sz => `<button type="button" data-size="${sz}" aria-pressed="${sz===s.size}">${sz}</button>`).join('');
+      const sizes = availableSizes.map(sz => `<button type="button" data-size="${sz}" aria-pressed="${sz===s.size}">${sz}</button>`).join('');
       return `<article class="d-card" data-id="${d.id}">
         <div class="d-media">
           <span class="d-badge">Coming Soon</span>
@@ -2099,16 +2235,16 @@
         </div>
         <div class="d-body">
           <h3 class="d-title">${d.title}</h3>
-          <p class="d-blurb">${d.blurb}</p>
+          <p class="d-blurb">${g.blurb || d.blurb}</p>
           <p class="d-label">${d.picker || 'Garment'}</p>
           <div class="d-pills">${garments}</div>
           <p class="d-label">Color</p>
           <div class="d-swatches">${swatches}</div>
           <p class="d-picked">${g.blank} · ${color.label}</p>
           <p class="d-label">Size</p>
-          <div class="d-sizes">${sizes}</div>
+          <div class="d-sizes">${sizes}</div>${g.sizePrices ? `<p class="d-picked">${availableSizes.map(sz => sz + ' $' + g.sizePrices[sz]).join(' · ')}</p>` : ''}
           <div class="d-price-row">
-            <span class="d-price">$${g.price}</span>
+            <span class="d-price">$${price}</span>
             <p class="d-ship">US shipping &amp; tax calculated at checkout once the store opens</p>
           </div>
           <button type="button" class="btn-soon" disabled>Coming Soon</button>
