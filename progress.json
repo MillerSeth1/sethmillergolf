@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "seasonStarts": "2026-10",
   "goal": "A competitive amateur season in Southern Arizona",
   "note": "Season prep is underway. Every GOLFTEC lesson, practice session, casual round, and event is logged here.",
@@ -415,6 +415,13 @@
       "course": "GOLFTEC Tucson",
       "hours": 0.5,
       "notes": "30-minute lesson focused on wedges."
+    },
+    {
+      "date": "2026-12-31",
+      "type": "practice",
+      "course": "GOLFTEC Tucson",
+      "hours": 0.5,
+      "notes": "30-minute practice session."
     }
   ]
 }
